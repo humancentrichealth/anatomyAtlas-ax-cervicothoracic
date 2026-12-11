@@ -1,0 +1,2914 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3",
+  "handoff_bytes": 121247,
+  "handoff_sha256": "f4927bd6e2e0a2c137e71694172f38386ec4dbc563d43cf24cdda7725308dc62",
+  "checked_at": "2026-11-30T09:04:14.383222+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\author-input\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.10d",
+      "bytes": 791168,
+      "sha256": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2",
+      "claimed": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\authorship.n3",
+      "bytes": 1581,
+      "sha256": "586b3df6ae87e759740879703df0abd02c65e7e70d7f8f94ef6722dbf9dc240a",
+      "claimed": "586b3df6ae87e759740879703df0abd02c65e7e70d7f8f94ef6722dbf9dc240a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\constituency.json",
+      "bytes": 3009,
+      "sha256": "e0fe3d62e0676aa65cdde5ac804b122b40e2aa75ef4841e95281c47847784246",
+      "claimed": "e0fe3d62e0676aa65cdde5ac804b122b40e2aa75ef4841e95281c47847784246"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\element-compile.log",
+      "bytes": 835,
+      "sha256": "1b9981b2d49ba577d05c33b7609c26b30b68016fdee90ddcf614c81695d042b0",
+      "claimed": "1b9981b2d49ba577d05c33b7609c26b30b68016fdee90ddcf614c81695d042b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\element-query.log",
+      "bytes": 213898,
+      "sha256": "f0f6ff092f32d3b5ed198300615cd7d584c2b9e15e616e56d7d42ddd0dbbc729",
+      "claimed": "f0f6ff092f32d3b5ed198300615cd7d584c2b9e15e616e56d7d42ddd0dbbc729"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\element.n3",
+      "bytes": 94781,
+      "sha256": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b",
+      "claimed": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\element.q42",
+      "bytes": 17183,
+      "sha256": "890e0c27938af38997da42c23ea1f501a5917cd7cb6ae690d260f157a68d5dcd",
+      "claimed": "890e0c27938af38997da42c23ea1f501a5917cd7cb6ae690d260f157a68d5dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\element.shacl.ttl",
+      "bytes": 765,
+      "sha256": "1388226a37e16c155ed7a40e3e03fb59c17e8405fe410e66e9c9a6439e5006b5",
+      "claimed": "1388226a37e16c155ed7a40e3e03fb59c17e8405fe410e66e9c9a6439e5006b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\element.shex",
+      "bytes": 191,
+      "sha256": "cf6ed915deb541405cb20956691fa95121e9d4a8f96e8d14dd829a9be2039e84",
+      "claimed": "cf6ed915deb541405cb20956691fa95121e9d4a8f96e8d14dd829a9be2039e84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\author.py",
+      "bytes": 8731,
+      "sha256": "e6e466fe4db813a468d1f758a4cd254c0252b46c5d6a346b4b35065e187e62ee",
+      "claimed": "e6e466fe4db813a468d1f758a4cd254c0252b46c5d6a346b4b35065e187e62ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\geometry-canal.vibe",
+      "bytes": 55895,
+      "sha256": "2b8b49437de5536dba88a9de9af2b5e563e472e22c0c23c9b12a1f8175ac91c1",
+      "claimed": "2b8b49437de5536dba88a9de9af2b5e563e472e22c0c23c9b12a1f8175ac91c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\geometry-exit-neutral.vibe",
+      "bytes": 248904,
+      "sha256": "cd6495ba832a06e7b1ca81b65ed8b2db1cd782da0d0a2f76a41161458c89bace",
+      "claimed": "cd6495ba832a06e7b1ca81b65ed8b2db1cd782da0d0a2f76a41161458c89bace"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\geometry-intact.vibe",
+      "bytes": 66338,
+      "sha256": "ffc42c1837e30456b824f3cd4812ca041ad69210e31a6eb899b4acecd2d19bb6",
+      "claimed": "ffc42c1837e30456b824f3cd4812ca041ad69210e31a6eb899b4acecd2d19bb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\geometry-left-c8-dissection.vibe",
+      "bytes": 16199,
+      "sha256": "b65db1d60d1903338169be9de59e4dede31fb93352ca8190926dba8d6e3f2fd5",
+      "claimed": "b65db1d60d1903338169be9de59e4dede31fb93352ca8190926dba8d6e3f2fd5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\geometry-left-c8-intact.vibe",
+      "bytes": 23071,
+      "sha256": "341dc482844e72a0f6797f70a163f9753ecacb4f066ed97a00a7ca472d6bfbb1",
+      "claimed": "341dc482844e72a0f6797f70a163f9753ecacb4f066ed97a00a7ca472d6bfbb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\geometry-nucleus.vibe",
+      "bytes": 44625,
+      "sha256": "5477a3fbe7855a1699d8e906ecd3d5798a30ea85a201ac1f09597a32949411c6",
+      "claimed": "5477a3fbe7855a1699d8e906ecd3d5798a30ea85a201ac1f09597a32949411c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\geometry-right-c8-dissection.vibe",
+      "bytes": 16564,
+      "sha256": "c7d0761c3a4ecee12a2785999000048baf9c4424ed3435099ab44e3b97d1bc12",
+      "claimed": "c7d0761c3a4ecee12a2785999000048baf9c4424ed3435099ab44e3b97d1bc12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\geometry-right-c8-intact.vibe",
+      "bytes": 23588,
+      "sha256": "e2d366dbbbdd218e0973ad0ef9288dcef4b08a4ac9807ca8bcd3a7a6e4af950c",
+      "claimed": "e2d366dbbbdd218e0973ad0ef9288dcef4b08a4ac9807ca8bcd3a7a6e4af950c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\geometry-whole.vibe",
+      "bytes": 1066124,
+      "sha256": "eeb82cc0d13cbe13ad90914ffaf918337e3669b42b868e359427758530ad65d8",
+      "claimed": "eeb82cc0d13cbe13ad90914ffaf918337e3669b42b868e359427758530ad65d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\motion.py",
+      "bytes": 2566,
+      "sha256": "615265e4c6d44c3c098a615ad08b347366c26f8ab58d5172d8de876b650d8838",
+      "claimed": "615265e4c6d44c3c098a615ad08b347366c26f8ab58d5172d8de876b650d8838"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\package.py",
+      "bytes": 25170,
+      "sha256": "d953a059f3a314911305946ac1db6fc9a6fdcf24ccfa37d0e7f0994242f659e7",
+      "claimed": "d953a059f3a314911305946ac1db6fc9a6fdcf24ccfa37d0e7f0994242f659e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\profiles.py",
+      "bytes": 7305,
+      "sha256": "a081b921170a5a36973cc3eea8b9cf9f060e8424036d3264bd718e90b69cd535",
+      "claimed": "a081b921170a5a36973cc3eea8b9cf9f060e8424036d3264bd718e90b69cd535"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\routes.py",
+      "bytes": 6402,
+      "sha256": "99c1a0f6afdb2069644e816f66565e8a5202d2ed509ab437c766a51f997d4aa2",
+      "claimed": "99c1a0f6afdb2069644e816f66565e8a5202d2ed509ab437c766a51f997d4aa2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authoring\\sections.py",
+      "bytes": 8448,
+      "sha256": "fe3bc64aec169d29c399a84f6afd0169ef2978588d5f80310f05a4dc29adf43e",
+      "claimed": "fe3bc64aec169d29c399a84f6afd0169ef2978588d5f80310f05a4dc29adf43e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\authorship.n3",
+      "bytes": 1581,
+      "sha256": "586b3df6ae87e759740879703df0abd02c65e7e70d7f8f94ef6722dbf9dc240a",
+      "claimed": "586b3df6ae87e759740879703df0abd02c65e7e70d7f8f94ef6722dbf9dc240a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\c6-c7-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "69a04b7cef44950ec35dc9d7ddf069fac59b2075ea224556c1f0907c03e2b2ff",
+      "claimed": "69a04b7cef44950ec35dc9d7ddf069fac59b2075ea224556c1f0907c03e2b2ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\c6-c7-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "728dd33e079cd29eb4da6fdde7fcf7f628bf504d584bd6f3d03a330fba4eb9ba",
+      "claimed": "728dd33e079cd29eb4da6fdde7fcf7f628bf504d584bd6f3d03a330fba4eb9ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\c6.10d",
+      "bytes": 28672,
+      "sha256": "b64705d17357872163b454ee3b97586b971f8f2b0bfeb11393fd176bd9cc319f",
+      "claimed": "b64705d17357872163b454ee3b97586b971f8f2b0bfeb11393fd176bd9cc319f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\c7-t1-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "fc1ae77b74f0530e49898a5d19de90dd20a488821e295118ca79bd54592530ad",
+      "claimed": "fc1ae77b74f0530e49898a5d19de90dd20a488821e295118ca79bd54592530ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\c7-t1-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "044ee950a2b13e5053a3f84d2712c0a1f3d3d25fbae24a6a4d44ceaa7a5adf5f",
+      "claimed": "044ee950a2b13e5053a3f84d2712c0a1f3d3d25fbae24a6a4d44ceaa7a5adf5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\c7.10d",
+      "bytes": 30016,
+      "sha256": "9f0501b13edaf144d5dda11c514acc615ed60caa1cce8743c5a4a7de90381bd9",
+      "claimed": "9f0501b13edaf144d5dda11c514acc615ed60caa1cce8743c5a4a7de90381bd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "735807a6c1bd91701d274f9cc9ddd72e757efac57d3af691d3a463c3896e7b05",
+      "claimed": "735807a6c1bd91701d274f9cc9ddd72e757efac57d3af691d3a463c3896e7b05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "fa443335f6cf73bd1a90e8fdb319215870280e8fc76340aa2f938944769dbae0",
+      "claimed": "fa443335f6cf73bd1a90e8fdb319215870280e8fc76340aa2f938944769dbae0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-c8-foraminal-epineurial-sleeve.10d",
+      "bytes": 9152,
+      "sha256": "294f34cf2e651f0fdadd488162afe46db9708f6047d6308f22b74e62f46e3841",
+      "claimed": "294f34cf2e651f0fdadd488162afe46db9708f6047d6308f22b74e62f46e3841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c302cd45aaaa2c82612974a92d3f4a4072af052dedf88ccbfc69987e39944da",
+      "claimed": "6c302cd45aaaa2c82612974a92d3f4a4072af052dedf88ccbfc69987e39944da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "c6d959ebd6485c75cd834760b5ffa866e8b169e2f37561c8b6b09c940b54c038",
+      "claimed": "c6d959ebd6485c75cd834760b5ffa866e8b169e2f37561c8b6b09c940b54c038"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-sibson-suprapleural-dome.10d",
+      "bytes": 14592,
+      "sha256": "84706eb8be5d3161a12a4a88a2243dba213e2d80da218de338f40f7a0f2c8852",
+      "claimed": "84706eb8be5d3161a12a4a88a2243dba213e2d80da218de338f40f7a0f2c8852"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c67c31e7270ac039e00978090fc019a93dc6fcbe3b7e93c554431ad37c59f07",
+      "claimed": "6c67c31e7270ac039e00978090fc019a93dc6fcbe3b7e93c554431ad37c59f07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "239a9a4ed4be25701c8da6eeb1fa1a1e6f8a986c40dd05fe08df7241e910fc03",
+      "claimed": "239a9a4ed4be25701c8da6eeb1fa1a1e6f8a986c40dd05fe08df7241e910fc03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "842d176b1052cf549f803d65ffe5f3bf8631981f53b93b5869542f07988d639c",
+      "claimed": "842d176b1052cf549f803d65ffe5f3bf8631981f53b93b5869542f07988d639c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "cfaa52400ffd2a5d89e4a61545c01f115a19160e7552adb79e5abe4e581b365f",
+      "claimed": "cfaa52400ffd2a5d89e4a61545c01f115a19160e7552adb79e5abe4e581b365f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\left-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "653f95c968cf363745f4415e6252d072d8139a734853250b1cc56fb0fcdcaf0c",
+      "claimed": "653f95c968cf363745f4415e6252d072d8139a734853250b1cc56fb0fcdcaf0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\nuchal-to-supraspinous-ligament.10d",
+      "bytes": 9664,
+      "sha256": "56c8bce46902108c98bb1f26ad59e997fed4cb37690ded43d5692a97f5f9d550",
+      "claimed": "56c8bce46902108c98bb1f26ad59e997fed4cb37690ded43d5692a97f5f9d550"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "76213b68265eac6021061d96caa1f7fb1be22a54c03eea7ca6e4453365583be7",
+      "claimed": "76213b68265eac6021061d96caa1f7fb1be22a54c03eea7ca6e4453365583be7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "b589ae7ad7f4dddec217e18cec1944257779c4e86a6861571dd9142db5e60659",
+      "claimed": "b589ae7ad7f4dddec217e18cec1944257779c4e86a6861571dd9142db5e60659"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-c8-foraminal-epineurial-sleeve.10d",
+      "bytes": 9216,
+      "sha256": "6a0c2a6fc68da85270e2a06add6b0c866709613b52ce13d0b873d005f26f12be",
+      "claimed": "6a0c2a6fc68da85270e2a06add6b0c866709613b52ce13d0b873d005f26f12be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "7a64146c31f9a36d88111c460a8860c5dcd8297303563b1658b2fddd8b71d811",
+      "claimed": "7a64146c31f9a36d88111c460a8860c5dcd8297303563b1658b2fddd8b71d811"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "b2286849eaa728544746dfbab48549ca147f2c8c45d10ef3c813c5eb4d79e489",
+      "claimed": "b2286849eaa728544746dfbab48549ca147f2c8c45d10ef3c813c5eb4d79e489"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-sibson-suprapleural-dome.10d",
+      "bytes": 14336,
+      "sha256": "9dee34b45bcb855b7959220ec765b363b6167b1b3592c56ddaf3ae2b1e56664e",
+      "claimed": "9dee34b45bcb855b7959220ec765b363b6167b1b3592c56ddaf3ae2b1e56664e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "63dcb8797accff6b917d9c029fe1ad92d93181d16a216b164fbf0bc30ffde4cb",
+      "claimed": "63dcb8797accff6b917d9c029fe1ad92d93181d16a216b164fbf0bc30ffde4cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "5505320eccffae801afb5282be3a4d6a2dea43fbd0cc19dae0dd7bb7fd3377d3",
+      "claimed": "5505320eccffae801afb5282be3a4d6a2dea43fbd0cc19dae0dd7bb7fd3377d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "08a6d01ddb787a55ae82e6ae64500a981b0b60b9b0624b1439d49d1ed28bca4d",
+      "claimed": "08a6d01ddb787a55ae82e6ae64500a981b0b60b9b0624b1439d49d1ed28bca4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "261a5d5ce88474db2a1b086ff928f3c5f01b918b8563b01421775b1795fc9972",
+      "claimed": "261a5d5ce88474db2a1b086ff928f3c5f01b918b8563b01421775b1795fc9972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\right-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "bb8df4f6b65f0865637e9d02588cfee1449fe37398eaa720ecc2d93918feb3d7",
+      "claimed": "bb8df4f6b65f0865637e9d02588cfee1449fe37398eaa720ecc2d93918feb3d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t1-t2-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "560c3382394d1c4a9bea3b953d45214e83a6385cd618f63d58d95bf7b9c5fe88",
+      "claimed": "560c3382394d1c4a9bea3b953d45214e83a6385cd618f63d58d95bf7b9c5fe88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t1-t2-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "bd3454dbdd2a75f3ab1e6e0305c12b460483e94e89475a65446b872fdb8f6c00",
+      "claimed": "bd3454dbdd2a75f3ab1e6e0305c12b460483e94e89475a65446b872fdb8f6c00"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t1.10d",
+      "bytes": 31360,
+      "sha256": "6f96d55410e0ddadc7264964bc8c13c7acbe8d703d98815cccae62213ba08ada",
+      "claimed": "6f96d55410e0ddadc7264964bc8c13c7acbe8d703d98815cccae62213ba08ada"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t2-t3-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "908b51f2ffca66694b3325b7b1e1fd5c3566e7a216b03895d8ef8b3ecd23044e",
+      "claimed": "908b51f2ffca66694b3325b7b1e1fd5c3566e7a216b03895d8ef8b3ecd23044e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t2-t3-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "911b2101b04d39c324716ecb57217033a901e8075c80cc7f2517b35a251e1211",
+      "claimed": "911b2101b04d39c324716ecb57217033a901e8075c80cc7f2517b35a251e1211"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t2.10d",
+      "bytes": 30528,
+      "sha256": "34e21949ef89762f1730e9fb0fa33caeca201582ba7e98966da06008b86c34d4",
+      "claimed": "34e21949ef89762f1730e9fb0fa33caeca201582ba7e98966da06008b86c34d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t3-t4-disc-annulus.10d",
+      "bytes": 25088,
+      "sha256": "7efb1e486ca952572f8a8bb48732f9c014f9da7f9004f8b24abcf326e849f190",
+      "claimed": "7efb1e486ca952572f8a8bb48732f9c014f9da7f9004f8b24abcf326e849f190"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t3-t4-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "66bee65375ae45081a9d3c6846149c38f5626118227f6a9013c6850f5a40a0bf",
+      "claimed": "66bee65375ae45081a9d3c6846149c38f5626118227f6a9013c6850f5a40a0bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t3.10d",
+      "bytes": 30784,
+      "sha256": "3b2e8f33c764b9d75b80571be4b862ceb463b49feef4c84b5e066ede249d120c",
+      "claimed": "3b2e8f33c764b9d75b80571be4b862ceb463b49feef4c84b5e066ede249d120c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t4-t5-disc-annulus.10d",
+      "bytes": 25408,
+      "sha256": "cac25329f49352d7393725fb26e402a68b87303fccfbda7d873abbd1a211ff24",
+      "claimed": "cac25329f49352d7393725fb26e402a68b87303fccfbda7d873abbd1a211ff24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t4-t5-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "de945cd33d3e0adef5e151d90b40b405ba63ec5274d64dbdd85ae8afce695ae6",
+      "claimed": "de945cd33d3e0adef5e151d90b40b405ba63ec5274d64dbdd85ae8afce695ae6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t4.10d",
+      "bytes": 31360,
+      "sha256": "5a66f2cb371c3fcfddb1cf03a7c9dae4f3da4cd7735e7e77382e78598824a279",
+      "claimed": "5a66f2cb371c3fcfddb1cf03a7c9dae4f3da4cd7735e7e77382e78598824a279"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\constituents\\t5.10d",
+      "bytes": 31872,
+      "sha256": "6019823a976b7e4d4b0f93301a72a247d0b917c2d7f7a73fb9642a9a7c4c71a9",
+      "claimed": "6019823a976b7e4d4b0f93301a72a247d0b917c2d7f7a73fb9642a9a7c4c71a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\diagnostics\\axial-c7-t1-disc-and-foramina.json",
+      "bytes": 1077,
+      "sha256": "6a2a1e27020cf9c0c53c6932dd26e105ab5719c6acaa1b2f9bf1655e0ff67d3b",
+      "claimed": "6a2a1e27020cf9c0c53c6932dd26e105ab5719c6acaa1b2f9bf1655e0ff67d3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\diagnostics\\axial-c7-t1-intact-nucleus-tissue.json",
+      "bytes": 1422,
+      "sha256": "c7bf925967943c32260c6367029dc05462419fc341447aca7ca6d6d066403ac6",
+      "claimed": "c7bf925967943c32260c6367029dc05462419fc341447aca7ca6d6d066403ac6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\diagnostics\\coronal-c6-t5-pedicles-and-thoracic-inlet.json",
+      "bytes": 1075,
+      "sha256": "34071018744a1c26f60df0316ac1772e7d94e11e82a4fdabc14e6e1751ce200f",
+      "claimed": "34071018744a1c26f60df0316ac1772e7d94e11e82a4fdabc14e6e1751ce200f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\diagnostics\\midsagittal-c6-t5-transition-column.json",
+      "bytes": 1418,
+      "sha256": "6be162f8600a0b54a8d5a1ce89fc8d4a699a021e880faa4c2595144820ca3cf7",
+      "claimed": "6be162f8600a0b54a8d5a1ce89fc8d4a699a021e880faa4c2595144820ca3cf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\diagnostics\\oblique-left-c8-intact-ganglion-tissue.json",
+      "bytes": 1481,
+      "sha256": "be385c92ef20f142694983c46498dd9c2cae74885472a81cd19d10ca59065b9e",
+      "claimed": "be385c92ef20f142694983c46498dd9c2cae74885472a81cd19d10ca59065b9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\diagnostics\\oblique-left-c8-open-foraminal-control.json",
+      "bytes": 1141,
+      "sha256": "bc53b8b51ef44e05986bc87b33396c5f5fcc6c0444d755f7090788ef11588190",
+      "claimed": "bc53b8b51ef44e05986bc87b33396c5f5fcc6c0444d755f7090788ef11588190"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\diagnostics\\oblique-right-c8-intact-ganglion-tissue.json",
+      "bytes": 1482,
+      "sha256": "578b27475cbf23182da1315d9e454113836e2eb90c8d749827c0ba7f96a67d6e",
+      "claimed": "578b27475cbf23182da1315d9e454113836e2eb90c8d749827c0ba7f96a67d6e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\diagnostics\\oblique-right-c8-open-foraminal-control.json",
+      "bytes": 1487,
+      "sha256": "418df9ba7549a51c056dc3f08f9e7d4bca3801e0a66b48f006e025976fb388f8",
+      "claimed": "418df9ba7549a51c056dc3f08f9e7d4bca3801e0a66b48f006e025976fb388f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\element.n3",
+      "bytes": 94781,
+      "sha256": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b",
+      "claimed": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\element.q42",
+      "bytes": 17183,
+      "sha256": "890e0c27938af38997da42c23ea1f501a5917cd7cb6ae690d260f157a68d5dcd",
+      "claimed": "890e0c27938af38997da42c23ea1f501a5917cd7cb6ae690d260f157a68d5dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\element.shacl.ttl",
+      "bytes": 765,
+      "sha256": "1388226a37e16c155ed7a40e3e03fb59c17e8405fe410e66e9c9a6439e5006b5",
+      "claimed": "1388226a37e16c155ed7a40e3e03fb59c17e8405fe410e66e9c9a6439e5006b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\element.shex",
+      "bytes": 191,
+      "sha256": "cf6ed915deb541405cb20956691fa95121e9d4a8f96e8d14dd829a9be2039e84",
+      "claimed": "cf6ed915deb541405cb20956691fa95121e9d4a8f96e8d14dd829a9be2039e84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.10d",
+      "bytes": 791168,
+      "sha256": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2",
+      "claimed": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.n3",
+      "bytes": 94781,
+      "sha256": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b",
+      "claimed": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.q42",
+      "bytes": 17183,
+      "sha256": "0ec9d1091e1b0d217b6ccb05fd47d2128ea96db2043a0f0852b594e21c967193",
+      "claimed": "0ec9d1091e1b0d217b6ccb05fd47d2128ea96db2043a0f0852b594e21c967193"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.sdfb",
+      "bytes": 250048,
+      "sha256": "670d83076636b59d4a40fa7207302fc6a3ae7811f6570ece2a5ffd424b20ad08",
+      "claimed": "670d83076636b59d4a40fa7207302fc6a3ae7811f6570ece2a5ffd424b20ad08"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 669,
+      "sha256": "19c9635afd7316b7ab69d529402bcb573696a016ec3320e6bf389a9b74b67371",
+      "claimed": "19c9635afd7316b7ab69d529402bcb573696a016ec3320e6bf389a9b74b67371"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\motion\\c6-extension.10d",
+      "bytes": 28672,
+      "sha256": "7a0f5fdc1333051b18d58e05aa34a3697a093692f04322cc81cf85cb071bb129",
+      "claimed": "7a0f5fdc1333051b18d58e05aa34a3697a093692f04322cc81cf85cb071bb129"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\motion\\c6-flexion.10d",
+      "bytes": 28672,
+      "sha256": "ba1052395d91585d473c99ac1a4d8129b57dcce4d5f4253a0b289bcfaff5280f",
+      "claimed": "ba1052395d91585d473c99ac1a4d8129b57dcce4d5f4253a0b289bcfaff5280f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\motion\\c6-rest.10d",
+      "bytes": 28672,
+      "sha256": "b3142bda7b5cae1cd3bf81641a254025684207bed0b34b88eaa04a3a42e2cb0f",
+      "claimed": "b3142bda7b5cae1cd3bf81641a254025684207bed0b34b88eaa04a3a42e2cb0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\motion\\c7-extension.10d",
+      "bytes": 30272,
+      "sha256": "ab571fc1e3312365245660ad34c2bf1ca0b3312900cfb8de68ea94b29bd77ca5",
+      "claimed": "ab571fc1e3312365245660ad34c2bf1ca0b3312900cfb8de68ea94b29bd77ca5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\motion\\c7-flexion.10d",
+      "bytes": 30272,
+      "sha256": "e9dd23a469356522211b65fd0f871648a53e5363dc08b6874ee1a22283e3694d",
+      "claimed": "e9dd23a469356522211b65fd0f871648a53e5363dc08b6874ee1a22283e3694d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\motion\\c7-rest.10d",
+      "bytes": 30016,
+      "sha256": "546275709d340387635fdf8b30f38effe15985dc1073e07f984a19c0bfbfeb5a",
+      "claimed": "546275709d340387635fdf8b30f38effe15985dc1073e07f984a19c0bfbfeb5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\motion\\t1-extension.10d",
+      "bytes": 31360,
+      "sha256": "3c3d1299d0d15832e4a2ccf78c4e4046636992d1ec4cfb0b8e8078dc50e65527",
+      "claimed": "3c3d1299d0d15832e4a2ccf78c4e4046636992d1ec4cfb0b8e8078dc50e65527"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\motion\\t1-flexion.10d",
+      "bytes": 31360,
+      "sha256": "bd3e0ec34fef28f91ecab4914409ac70624c187ee9cb17f7243f5f0df975098c",
+      "claimed": "bd3e0ec34fef28f91ecab4914409ac70624c187ee9cb17f7243f5f0df975098c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\motion\\t1-rest.10d",
+      "bytes": 31360,
+      "sha256": "f1c732a10ef506c5b9f17af9a8dc862b443f8718c0b1f6e060ab1e31475f3e71",
+      "claimed": "f1c732a10ef506c5b9f17af9a8dc862b443f8718c0b1f6e060ab1e31475f3e71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\partonomy-rules.n3",
+      "bytes": 248,
+      "sha256": "419f1ae8707534335ba66ed23d4bf3674c0c6c6983bb3f2ea66e280bbe5be40c",
+      "claimed": "419f1ae8707534335ba66ed23d4bf3674c0c6c6983bb3f2ea66e280bbe5be40c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\canal.10d",
+      "bytes": 223872,
+      "sha256": "5eaac3fa060eb811422ca9058f4d2150d8d0495854dae792513ac405866bac3b",
+      "claimed": "5eaac3fa060eb811422ca9058f4d2150d8d0495854dae792513ac405866bac3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\canal.sdfb",
+      "bytes": 191296,
+      "sha256": "6415019fafeda63fa8389e2cb35cbda8567b1af85f16adae95dac4cbe175c629",
+      "claimed": "6415019fafeda63fa8389e2cb35cbda8567b1af85f16adae95dac4cbe175c629"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\exit-neutral.10d",
+      "bytes": 313856,
+      "sha256": "863561152857ea54023323a57baa54f50fd2d2cb304043bfdb77fbdb5fd974db",
+      "claimed": "863561152857ea54023323a57baa54f50fd2d2cb304043bfdb77fbdb5fd974db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\exit-neutral.sdfb",
+      "bytes": 195904,
+      "sha256": "5daa5ed4fee8b5e469c11c178d45764e74a541fed1bb05d029a021d6993f120a",
+      "claimed": "5daa5ed4fee8b5e469c11c178d45764e74a541fed1bb05d029a021d6993f120a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\intact.10d",
+      "bytes": 274176,
+      "sha256": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097",
+      "claimed": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\intact.sdfb",
+      "bytes": 239680,
+      "sha256": "d498b142780645673ec61651618ab243bff3a0c90b9bf648cf2e7b2eba1a1679",
+      "claimed": "d498b142780645673ec61651618ab243bff3a0c90b9bf648cf2e7b2eba1a1679"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\left-c8-dissection.10d",
+      "bytes": 126784,
+      "sha256": "99ace12916051975ef31f99d0a42f2c38e8696d19fcf0951c8f735b313667dbc",
+      "claimed": "99ace12916051975ef31f99d0a42f2c38e8696d19fcf0951c8f735b313667dbc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\left-c8-dissection.sdfb",
+      "bytes": 116416,
+      "sha256": "a90df4dd44be025673d7fe521bae41f871b9045af308212cf736678816e788f6",
+      "claimed": "a90df4dd44be025673d7fe521bae41f871b9045af308212cf736678816e788f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\left-c8-intact.10d",
+      "bytes": 129856,
+      "sha256": "07fe7ffe43f47172763b558a1c45dcc135463b7076be16bbb24db20166d52b95",
+      "claimed": "07fe7ffe43f47172763b558a1c45dcc135463b7076be16bbb24db20166d52b95"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\left-c8-intact.sdfb",
+      "bytes": 116416,
+      "sha256": "68844a77bc91cd55f570b7af0d8a649abb9b23873bc8f31dce0898f86411ecee",
+      "claimed": "68844a77bc91cd55f570b7af0d8a649abb9b23873bc8f31dce0898f86411ecee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\nucleus.10d",
+      "bytes": 264128,
+      "sha256": "ca0956f6f16a0a3ade4826035cb03521b83d5748622778e56976dbcd078aa586",
+      "claimed": "ca0956f6f16a0a3ade4826035cb03521b83d5748622778e56976dbcd078aa586"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\nucleus.sdfb",
+      "bytes": 239680,
+      "sha256": "3575ca40fc54d4954464d73b04e526568b0bba6ebc58c52c0ed85ff3bc1e5f73",
+      "claimed": "3575ca40fc54d4954464d73b04e526568b0bba6ebc58c52c0ed85ff3bc1e5f73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\right-c8-dissection.10d",
+      "bytes": 126848,
+      "sha256": "edd85fe90033cc2474e2e15437cb6c63acc93d9fbf17be4d199f5fd88c9b1ca7",
+      "claimed": "edd85fe90033cc2474e2e15437cb6c63acc93d9fbf17be4d199f5fd88c9b1ca7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\right-c8-dissection.sdfb",
+      "bytes": 116416,
+      "sha256": "e3d0c052efd55ca0af900a5bcbbe499df79b0cbb3dfb20880881ee916e67c87d",
+      "claimed": "e3d0c052efd55ca0af900a5bcbbe499df79b0cbb3dfb20880881ee916e67c87d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\right-c8-intact.10d",
+      "bytes": 129920,
+      "sha256": "a1e767abea14fd380f3407f819c49cd530d3270a2a62923333cd626b321fb4be",
+      "claimed": "a1e767abea14fd380f3407f819c49cd530d3270a2a62923333cd626b321fb4be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\right-c8-intact.sdfb",
+      "bytes": 116416,
+      "sha256": "1d49a0d6506bebde286167e18555510642a22bff0a64d24e163989a0184b9a9f",
+      "claimed": "1d49a0d6506bebde286167e18555510642a22bff0a64d24e163989a0184b9a9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\registered\\whole.10d",
+      "bytes": 735104,
+      "sha256": "719262d392332483e09c7326add6c0c9896bca96fc66319471602fdc92c876fe",
+      "claimed": "719262d392332483e09c7326add6c0c9896bca96fc66319471602fdc92c876fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\sections\\axial-c7-t1-nucleus-removal-interface.json",
+      "bytes": 1447,
+      "sha256": "9191bd04a254605fc7c53a0fd9c6fa2e2b877ba1e4c7f321b98bc35888a14905",
+      "claimed": "9191bd04a254605fc7c53a0fd9c6fa2e2b877ba1e4c7f321b98bc35888a14905"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\sections\\oblique-left-c8-foraminal-dissection-interface.json",
+      "bytes": 1510,
+      "sha256": "75461568203be87a65bcf7b1b528b6bd39b8e6eba3a3a74a4fc7d8c18c7c9790",
+      "claimed": "75461568203be87a65bcf7b1b528b6bd39b8e6eba3a3a74a4fc7d8c18c7c9790"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\sections\\oblique-right-c8-foraminal-dissection-interface.json",
+      "bytes": 1511,
+      "sha256": "e21d5f57e0715d51bb089cfb4ffec0fc14caee1642f9203c8e036549e0d238fb",
+      "claimed": "e21d5f57e0715d51bb089cfb4ffec0fc14caee1642f9203c8e036549e0d238fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\sections\\oblique-t1-vertebral-canal-registered-companion.json",
+      "bytes": 1507,
+      "sha256": "283eeea1bb3130edddf611acf61d202c06ddd6eadcb0113bf34a7f4eba45db4e",
+      "claimed": "283eeea1bb3130edddf611acf61d202c06ddd6eadcb0113bf34a7f4eba45db4e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\species.md",
+      "bytes": 1784,
+      "sha256": "e27a3caf4ad7615d8370c2017efe875fecc9836b477fd883f1ffac094755668d",
+      "claimed": "e27a3caf4ad7615d8370c2017efe875fecc9836b477fd883f1ffac094755668d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\verification\\assembled-crossings.json",
+      "bytes": 275,
+      "sha256": "07ca747c60b8d2a49a8127a610dbf41df1f5286499ddfaba79143d0000714958",
+      "claimed": "07ca747c60b8d2a49a8127a610dbf41df1f5286499ddfaba79143d0000714958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\verification\\assembled-topology.json",
+      "bytes": 5884,
+      "sha256": "89ab90bda14b7b185aab11c2f0ebcd159e32ad2a47fad16ee8a24e605e4ba58a",
+      "claimed": "89ab90bda14b7b185aab11c2f0ebcd159e32ad2a47fad16ee8a24e605e4ba58a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\verification\\constituency.json",
+      "bytes": 3009,
+      "sha256": "e0fe3d62e0676aa65cdde5ac804b122b40e2aa75ef4841e95281c47847784246",
+      "claimed": "e0fe3d62e0676aa65cdde5ac804b122b40e2aa75ef4841e95281c47847784246"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\verification\\native-rig-motion.json",
+      "bytes": 6413,
+      "sha256": "1198253dce7a3b21ee637585501d2ca873d3adf79f57f2bc14f4db9a304b6407",
+      "claimed": "1198253dce7a3b21ee637585501d2ca873d3adf79f57f2bc14f4db9a304b6407"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\verification\\ontology-readback.json",
+      "bytes": 15048,
+      "sha256": "b8254da9f812c94014ce0acc3c73fb20ac46dc2dc8b0955c848c5744e6e6a1aa",
+      "claimed": "b8254da9f812c94014ce0acc3c73fb20ac46dc2dc8b0955c848c5744e6e6a1aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\verification\\section-evidence.json",
+      "bytes": 46798,
+      "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+      "claimed": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\verification\\semantic-parity.json",
+      "bytes": 2753,
+      "sha256": "3b6972dec9be13c30ca35cd8aab288c7bca1e7b41a6dca78d883300ec080df2d",
+      "claimed": "3b6972dec9be13c30ca35cd8aab288c7bca1e7b41a6dca78d883300ec080df2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\export\\verification\\signed-anatomical-route-matrix.json",
+      "bytes": 55636,
+      "sha256": "8a2601bf54f2d4d1921cf9e551832c6d6c10906eecea9d2f75e4e70a63a8bdb1",
+      "claimed": "8a2601bf54f2d4d1921cf9e551832c6d6c10906eecea9d2f75e4e70a63a8bdb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2-compile.log",
+      "bytes": 1319,
+      "sha256": "16eb9f5a5ce73d51a07c86a5830dff354785639dbcff5d28860b8591c6606d03",
+      "claimed": "16eb9f5a5ce73d51a07c86a5830dff354785639dbcff5d28860b8591c6606d03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2-query.log",
+      "bytes": 214019,
+      "sha256": "b9cb9a32bf6dd409e59c2ebd226d63065a07193e5ce8c81900a43114826442ef",
+      "claimed": "b9cb9a32bf6dd409e59c2ebd226d63065a07193e5ce8c81900a43114826442ef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.hmc",
+      "bytes": 15994543,
+      "sha256": "f78faa79bb27246b55300178958ee183382cc3ca29270d1e42e38685ae6a00f3",
+      "claimed": "f78faa79bb27246b55300178958ee183382cc3ca29270d1e42e38685ae6a00f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.n3",
+      "bytes": 94781,
+      "sha256": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b",
+      "claimed": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.q42",
+      "bytes": 17183,
+      "sha256": "0ec9d1091e1b0d217b6ccb05fd47d2128ea96db2043a0f0852b594e21c967193",
+      "claimed": "0ec9d1091e1b0d217b6ccb05fd47d2128ea96db2043a0f0852b594e21c967193"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\manifest.q42.yaml",
+      "bytes": 669,
+      "sha256": "19c9635afd7316b7ab69d529402bcb573696a016ec3320e6bf389a9b74b67371",
+      "claimed": "19c9635afd7316b7ab69d529402bcb573696a016ec3320e6bf389a9b74b67371"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\model-parameter-ledger.json",
+      "bytes": 1611,
+      "sha256": "5e4ac3fa22dcac0d3c80528c75d738ee75c718909aa21e5cdb9f704bd6532e60",
+      "claimed": "5e4ac3fa22dcac0d3c80528c75d738ee75c718909aa21e5cdb9f704bd6532e60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\model-validation.json",
+      "bytes": 3932,
+      "sha256": "5e23208fa90f9e41f560155e35f1a43c52973d52515e95183f7ebe9d753e5a68",
+      "claimed": "5e23208fa90f9e41f560155e35f1a43c52973d52515e95183f7ebe9d753e5a68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\native-verification.json",
+      "bytes": 52307,
+      "sha256": "b4142674b37920ba0a12a5ac1b35482f70e9356c151b881656a73bcc12f91a14",
+      "claimed": "b4142674b37920ba0a12a5ac1b35482f70e9356c151b881656a73bcc12f91a14"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma10458.log",
+      "bytes": 298,
+      "sha256": "b0d3220bfeaa46aed246eb105e1c90f500ecc56afba65eb8d4a3d76518fa3f04",
+      "claimed": "b0d3220bfeaa46aed246eb105e1c90f500ecc56afba65eb8d4a3d76518fa3f04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma12234.log",
+      "bytes": 226,
+      "sha256": "b4a2f2cffd901fc09ab037adebf89cb66822924dadb559c20626a225cfe77dc6",
+      "claimed": "b4a2f2cffd901fc09ab037adebf89cb66822924dadb559c20626a225cfe77dc6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma12524.log",
+      "bytes": 252,
+      "sha256": "41adfb59cb50154728ad8ad9d60ee6cc30c252c7af4b8068729731c5f0f2da4c",
+      "claimed": "41adfb59cb50154728ad8ad9d60ee6cc30c252c7af4b8068729731c5f0f2da4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma12525.log",
+      "bytes": 256,
+      "sha256": "7c5b5a10320ca773142a861dad5785a7f41966ea328d1adea1e08e88199eb885",
+      "claimed": "7c5b5a10320ca773142a861dad5785a7f41966ea328d1adea1e08e88199eb885"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma13425.log",
+      "bytes": 248,
+      "sha256": "90c787a73fcb0da5c106eeddf20bb1da383cc0576f2faf1dc65d536e805841ec",
+      "claimed": "90c787a73fcb0da5c106eeddf20bb1da383cc0576f2faf1dc65d536e805841ec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma13427.log",
+      "bytes": 240,
+      "sha256": "c11fab28cf463bb8edeaa418957d185b22105bf4522f6b0d428e9843c6675775",
+      "claimed": "c11fab28cf463bb8edeaa418957d185b22105bf4522f6b0d428e9843c6675775"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma13495.log",
+      "bytes": 300,
+      "sha256": "d4f793db05558ff1f967fdcd0167488ce80d72b76b7c975f6f28e416e962d2c6",
+      "claimed": "d4f793db05558ff1f967fdcd0167488ce80d72b76b7c975f6f28e416e962d2c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma13500.log",
+      "bytes": 298,
+      "sha256": "8a03f813578c250e860c26dfe2223b97820e4b2beb077b5a20e51899c49e3005",
+      "claimed": "8a03f813578c250e860c26dfe2223b97820e4b2beb077b5a20e51899c49e3005"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma13501.log",
+      "bytes": 300,
+      "sha256": "6fdbeb8228d2af6b9ad4d16bf458f8aae6e2548211aaee755e2d96b3ad4ab210",
+      "claimed": "6fdbeb8228d2af6b9ad4d16bf458f8aae6e2548211aaee755e2d96b3ad4ab210"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma13899.log",
+      "bytes": 298,
+      "sha256": "3850c8f1698e2c951bfa0aa78916a9bd0d366e66e978cf7156eeb75085b339c7",
+      "claimed": "3850c8f1698e2c951bfa0aa78916a9bd0d366e66e978cf7156eeb75085b339c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma13900.log",
+      "bytes": 302,
+      "sha256": "fccd1cfa91e5f6bfc32e6917b3b6bf3d83f913e58a54884da5b119cbf8577a53",
+      "claimed": "fccd1cfa91e5f6bfc32e6917b3b6bf3d83f913e58a54884da5b119cbf8577a53"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma24931.log",
+      "bytes": 342,
+      "sha256": "5c2cd87db50c7363712825aa8f7fed65c055eee6ad605228515890a34edc3282",
+      "claimed": "5c2cd87db50c7363712825aa8f7fed65c055eee6ad605228515890a34edc3282"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma306219.log",
+      "bytes": 262,
+      "sha256": "9a9a2a7c049a15ea3ce95b5aec5f350b8d3d509d9c380166eec3c8d86e9e9e42",
+      "claimed": "9a9a2a7c049a15ea3ce95b5aec5f350b8d3d509d9c380166eec3c8d86e9e9e42"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma34836.log",
+      "bytes": 240,
+      "sha256": "2d243900d23b8a679bef8ea4d234991898690a9ec4f9eddc55cbebb541f45d6f",
+      "claimed": "2d243900d23b8a679bef8ea4d234991898690a9ec4f9eddc55cbebb541f45d6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma57866.log",
+      "bytes": 248,
+      "sha256": "0fa15cdb7915ed268019ad62a0a6c2ee977bf5b0f232a59b9597fbf578c616c8",
+      "claimed": "0fa15cdb7915ed268019ad62a0a6c2ee977bf5b0f232a59b9597fbf578c616c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma6038.log",
+      "bytes": 258,
+      "sha256": "65716757a5330dfdfba80059857468a5a3adb89e68a83cbf4ee8b01fe4ed10f0",
+      "claimed": "65716757a5330dfdfba80059857468a5a3adb89e68a83cbf4ee8b01fe4ed10f0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma6039.log",
+      "bytes": 256,
+      "sha256": "d36eed70cc219072d25f6da55bc4bc06815e9fd18b2a10ca45ef152828c76773",
+      "claimed": "d36eed70cc219072d25f6da55bc4bc06815e9fd18b2a10ca45ef152828c76773"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma6462.log",
+      "bytes": 260,
+      "sha256": "d982cffd4609419fcf446e134db36f54ddf60e09d11e5bc1be45b537ec815fd2",
+      "claimed": "d982cffd4609419fcf446e134db36f54ddf60e09d11e5bc1be45b537ec815fd2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma6463.log",
+      "bytes": 258,
+      "sha256": "75bd236f366057652f952bdfd93f2314c2b5c60d3fbf0010fcd380cf09257edd",
+      "claimed": "75bd236f366057652f952bdfd93f2314c2b5c60d3fbf0010fcd380cf09257edd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma7857.log",
+      "bytes": 236,
+      "sha256": "9763a7693b60d824de94dbb1aa32446d8c125247b21c29e408c1bd0bd3f2b585",
+      "claimed": "9763a7693b60d824de94dbb1aa32446d8c125247b21c29e408c1bd0bd3f2b585"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma7987.log",
+      "bytes": 234,
+      "sha256": "1076a44fe0c213266db6fed548988c98a26e4c3da30cdda114c4e273f8e3d9fb",
+      "claimed": "1076a44fe0c213266db6fed548988c98a26e4c3da30cdda114c4e273f8e3d9fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma9165.log",
+      "bytes": 252,
+      "sha256": "1b5455e286469d5bb00dc7a9e9f63fa5fc9f82215fb2762973fc8cf9ec6d1a42",
+      "claimed": "1b5455e286469d5bb00dc7a9e9f63fa5fc9f82215fb2762973fc8cf9ec6d1a42"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma9187.log",
+      "bytes": 254,
+      "sha256": "6692a19998951cabf3b0347337da4746c48a20eb5e2caf426c09f5e2546ab485",
+      "claimed": "6692a19998951cabf3b0347337da4746c48a20eb5e2caf426c09f5e2546ab485"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma9209.log",
+      "bytes": 252,
+      "sha256": "141c1144adc2e1ae2b9142e202952917786e94220bb104beb1eeefc62a6905d9",
+      "claimed": "141c1144adc2e1ae2b9142e202952917786e94220bb104beb1eeefc62a6905d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma9248.log",
+      "bytes": 254,
+      "sha256": "dc6d6da23d6faf642d1b334d5e093d73b5404b21f6408abe9524f1d1fb37a9f4",
+      "claimed": "dc6d6da23d6faf642d1b334d5e093d73b5404b21f6408abe9524f1d1fb37a9f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma9340.log",
+      "bytes": 262,
+      "sha256": "73e9c9a24661ec468aef24a08888c9567a48603c119b3261a5f6a4f80ebd1619",
+      "claimed": "73e9c9a24661ec468aef24a08888c9567a48603c119b3261a5f6a4f80ebd1619"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma9680.log",
+      "bytes": 236,
+      "sha256": "f4f14c0397a6a8c30277de0a2ad630ae37d2e1479f87764ebb73de65b0d68acd",
+      "claimed": "f4f14c0397a6a8c30277de0a2ad630ae37d2e1479f87764ebb73de65b0d68acd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-fma9922.log",
+      "bytes": 252,
+      "sha256": "3996caa9002ce8e5085a22e45f0da38a6fcf418d446c641acdb6b1b966d58112",
+      "claimed": "3996caa9002ce8e5085a22e45f0da38a6fcf418d446c641acdb6b1b966d58112"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-readback.json",
+      "bytes": 15048,
+      "sha256": "b8254da9f812c94014ce0acc3c73fb20ac46dc2dc8b0955c848c5744e6e6a1aa",
+      "claimed": "b8254da9f812c94014ce0acc3c73fb20ac46dc2dc8b0955c848c5744e6e6a1aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-UBERON_0000044.log",
+      "bytes": 246,
+      "sha256": "8bb0c0aff3d42fb1c3b1d5b4d5136ae517d24a229f447d6f6f262aff60578ca7",
+      "claimed": "8bb0c0aff3d42fb1c3b1d5b4d5136ae517d24a229f447d6f6f262aff60578ca7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-UBERON_0000124.log",
+      "bytes": 226,
+      "sha256": "7af22ecd5aa3e239ca4bd5a1f0cb5ec9056b050a0dac35797b2262d46d0818d5",
+      "claimed": "7af22ecd5aa3e239ca4bd5a1f0cb5ec9056b050a0dac35797b2262d46d0818d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-UBERON_0001484.log",
+      "bytes": 240,
+      "sha256": "23783f267b56bb7858241a6299da84383ab718e33a14adf345d7ce81ca95d2c2",
+      "claimed": "23783f267b56bb7858241a6299da84383ab718e33a14adf345d7ce81ca95d2c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-UBERON_0001780.log",
+      "bytes": 230,
+      "sha256": "28b5bcea8c2863271c99159c3cd6f0c67d5f7fe2cc706f8a95debd2a508bfd20",
+      "claimed": "28b5bcea8c2863271c99159c3cd6f0c67d5f7fe2cc706f8a95debd2a508bfd20"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-UBERON_0002242.log",
+      "bytes": 238,
+      "sha256": "bf6d04bc9d2b88af25f4743231911e90c6dfbcdbc2e612987e9ee2e0f1100d1a",
+      "claimed": "bf6d04bc9d2b88af25f4743231911e90c6dfbcdbc2e612987e9ee2e0f1100d1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-UBERON_0002347.log",
+      "bytes": 240,
+      "sha256": "795a4115175faed20b2450c21b2c4f1e44d4343ad995eb318ad22a49fee95690",
+      "claimed": "795a4115175faed20b2450c21b2c4f1e44d4343ad995eb318ad22a49fee95690"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-UBERON_0002413.log",
+      "bytes": 240,
+      "sha256": "5a383bce652af865d119a03efde2a3fc322287a145ab0d7978e5d86d8698f85c",
+      "claimed": "5a383bce652af865d119a03efde2a3fc322287a145ab0d7978e5d86d8698f85c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-UBERON_0004715.log",
+      "bytes": 284,
+      "sha256": "c4c10d22aab2b95a296cf8713923ea12dc7ab9aacaca23d52556b332589da121",
+      "claimed": "c4c10d22aab2b95a296cf8713923ea12dc7ab9aacaca23d52556b332589da121"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\ontology-UBERON_0006692.log",
+      "bytes": 236,
+      "sha256": "2977c7e9b531896accda619a5a1a015114f47ab73c7cf8776d98bf44fcfb2526",
+      "claimed": "2977c7e9b531896accda619a5a1a015114f47ab73c7cf8776d98bf44fcfb2526"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\partonomy-rules.n3",
+      "bytes": 248,
+      "sha256": "419f1ae8707534335ba66ed23d4bf3674c0c6c6983bb3f2ea66e280bbe5be40c",
+      "claimed": "419f1ae8707534335ba66ed23d4bf3674c0c6c6983bb3f2ea66e280bbe5be40c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 383733,
+      "sha256": "69bd1b5987719fa146f3978d5c388fac15bde09c110134171b76c1b8a2de5e81",
+      "claimed": "69bd1b5987719fa146f3978d5c388fac15bde09c110134171b76c1b8a2de5e81"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\preview\\index.html",
+      "bytes": 1613233,
+      "sha256": "8b55a2767df31ccabd1acb431e8985bbdb25a31cc9de0e608d64497c474af5b4",
+      "claimed": "8b55a2767df31ccabd1acb431e8985bbdb25a31cc9de0e608d64497c474af5b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\preview\\review-receipt.json",
+      "bytes": 4082,
+      "sha256": "094bed21211657e300aab21adc8eb9fc0eb2acca1ffaf202841d2701bb0e8ca9",
+      "claimed": "094bed21211657e300aab21adc8eb9fc0eb2acca1ffaf202841d2701bb0e8ca9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 376874,
+      "sha256": "19e19d6935759d10dc5c74d05f6ba683fa9314d3c9a33a24901352023bda9fe9",
+      "claimed": "19e19d6935759d10dc5c74d05f6ba683fa9314d3c9a33a24901352023bda9fe9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 431872,
+      "sha256": "af4b29f94f5f9d58e1162cfcc702dfe06c7e6e646108d5d7e4f007ae32b95798",
+      "claimed": "af4b29f94f5f9d58e1162cfcc702dfe06c7e6e646108d5d7e4f007ae32b95798"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\preview-source.json",
+      "bytes": 1871,
+      "sha256": "8cca9bbe52a1fd430e622954e56f3734d88739c12667b3ccafee8083f5ae47d8",
+      "claimed": "8cca9bbe52a1fd430e622954e56f3734d88739c12667b3ccafee8083f5ae47d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\preview.log",
+      "bytes": 126,
+      "sha256": "8d102c63e549394a37b39a2e5266aa0a20a5bf7376117f1df3dde442fe852b4f",
+      "claimed": "8d102c63e549394a37b39a2e5266aa0a20a5bf7376117f1df3dde442fe852b4f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\produce.log",
+      "bytes": 451,
+      "sha256": "020582fc720d1531367e7add481b6f04d24fc4727e260aba88314aeb241cbf57",
+      "claimed": "020582fc720d1531367e7add481b6f04d24fc4727e260aba88314aeb241cbf57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\reopen.log",
+      "bytes": 465,
+      "sha256": "39f462807e8fe4705812ea4fe6d771ce98af48219ab3e4d97cd9eb2cfc2d28bd",
+      "claimed": "39f462807e8fe4705812ea4fe6d771ce98af48219ab3e4d97cd9eb2cfc2d28bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\section-evidence.json",
+      "bytes": 46798,
+      "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+      "claimed": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\semantic-parity.json",
+      "bytes": 2753,
+      "sha256": "3b6972dec9be13c30ca35cd8aab288c7bca1e7b41a6dca78d883300ec080df2d",
+      "claimed": "3b6972dec9be13c30ca35cd8aab288c7bca1e7b41a6dca78d883300ec080df2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\source.vibe",
+      "bytes": 8225,
+      "sha256": "fd59e96033f995fe351de0e0e9deb86791c89996bfe317df2d37a18b04415a74",
+      "claimed": "fd59e96033f995fe351de0e0e9deb86791c89996bfe317df2d37a18b04415a74"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\species.md",
+      "bytes": 1784,
+      "sha256": "e27a3caf4ad7615d8370c2017efe875fecc9836b477fd883f1ffac094755668d",
+      "claimed": "e27a3caf4ad7615d8370c2017efe875fecc9836b477fd883f1ffac094755668d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.hmc",
+      "bytes": 15994543,
+      "sha256": "f78faa79bb27246b55300178958ee183382cc3ca29270d1e42e38685ae6a00f3",
+      "claimed": "f78faa79bb27246b55300178958ee183382cc3ca29270d1e42e38685ae6a00f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\verify.log",
+      "bytes": 25514,
+      "sha256": "2afe159f8f69f560c7b7ccecbac874d6de7bae2fc723766d9f8a3547b747c882",
+      "claimed": "2afe159f8f69f560c7b7ccecbac874d6de7bae2fc723766d9f8a3547b747c882"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\selection.json",
+      "bytes": 7809,
+      "sha256": "f368359bf192feb92addf611d43f183e2eadf81411a7902e0fd082e65fe868c1",
+      "claimed": "f368359bf192feb92addf611d43f183e2eadf81411a7902e0fd082e65fe868c1"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\descriptors\\cuts.hmc",
+      "bytes": 4218002,
+      "sha256": "f171560f60ab0d5d48b158448e47d63c4e04d2eeb11230634f6f7b9523aed401"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\descriptors-final\\cuts.hmc",
+      "bytes": 4218037,
+      "sha256": "2f12110dbc1001f3753ed6417169d804d80f78d8176a0b3d2a0fa358fc83031d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\pose\\poses.hmc",
+      "bytes": 810905,
+      "sha256": "0629da43ddf95cef6f67828a0dd199afdbb807e2fed63215e21eb1603b6b3c52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\field\\profile.hmc",
+      "bytes": 3562770,
+      "sha256": "3f0d82d09756e377baadaa521ec66ca72ac2b4371b172ed0a02fcd2bae134a88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\profile.hmc",
+      "bytes": 2611077,
+      "sha256": "60ac3cbd3a030047d76ed4bde1e2dc852e1fff380199022a32c66d815586ac51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\right-c8-intact\\field\\profile.hmc",
+      "bytes": 305451,
+      "sha256": "f125dbeecb3591569a2284bfabcab88dc175d304a3747fab003281d2907446f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\right-c8-dissection\\field\\profile.hmc",
+      "bytes": 289074,
+      "sha256": "ea39b2cfac014bdf48a4f925f00d2546fd836379138f78b3e6e5e325550df323"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\nucleus\\field\\profile.hmc",
+      "bytes": 596243,
+      "sha256": "c07983992c26c22b00e361a9e0ef10e1d7d932dd32d514c12426b2aa2a53d532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\left-c8-intact\\field\\profile.hmc",
+      "bytes": 305444,
+      "sha256": "7c025997dddf3763ebf2f15443990c6f8da7ce14757e2038d2150d596966796d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\left-c8-dissection\\field\\profile.hmc",
+      "bytes": 284969,
+      "sha256": "7716ced989bd2d0b5d4a66274e54fd6784dcb49c14042e18d1d3c03fa99d1b6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\intact\\field\\profile.hmc",
+      "bytes": 645398,
+      "sha256": "78389db997b0c57e802e9b52aa4d97020d432de702a8e7e975b5cd8c9b9bcd9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\exit-neutral\\field\\profile.hmc",
+      "bytes": 948518,
+      "sha256": "b96f461e5037ce75a774523fe741c0429651733a9f45f2cb3fee0a3c02f3de9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\exit\\field\\profile.hmc",
+      "bytes": 948490,
+      "sha256": "7ab8e230a2226936e63dfbe96d23842e8c898f3fab540aa9e8e91e330e4b26f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\canal\\field\\profile.hmc",
+      "bytes": 534789,
+      "sha256": "1dac0c6509e1c2bc96b76ef4dd8cf072b4472902844cacb8a66319a55d2a571b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\field\\profile.hmc",
+      "bytes": 3489050,
+      "sha256": "4b9c4d7110ffe67b206a1dd585867b29e471b306c10c6648e11b0176eec95642"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\profile.hmc",
+      "bytes": 2531392,
+      "sha256": "04c595cf46d816751f75f2e82ee82cf2da60b2aaca7a1ef9d90c0c914576ec07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\nucleus\\field\\profile.hmc",
+      "bytes": 596243,
+      "sha256": "c07983992c26c22b00e361a9e0ef10e1d7d932dd32d514c12426b2aa2a53d532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\intact\\field\\profile.hmc",
+      "bytes": 645398,
+      "sha256": "78389db997b0c57e802e9b52aa4d97020d432de702a8e7e975b5cd8c9b9bcd9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\exit\\field\\profile.hmc",
+      "bytes": 891153,
+      "sha256": "662c05c4bebf08ea0bdd259f7758983a4d897a614eae406ef144839a11cbacec"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\canal\\field\\profile.hmc",
+      "bytes": 534789,
+      "sha256": "1dac0c6509e1c2bc96b76ef4dd8cf072b4472902844cacb8a66319a55d2a571b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\profile.hmc",
+      "bytes": 2531391,
+      "sha256": "fe5d2ef1e6bc6495c76486bc116c007755bdff7ab2f7e5af8462bcbe2f6f8eac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\field\\profile.hmc",
+      "bytes": 3353870,
+      "sha256": "c8e863081347de10be77fd480fd05f6c020535d46f0e86dd3628a9739ea8e135"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\profile.hmc",
+      "bytes": 2449446,
+      "sha256": "b2703484b8c4865fea66e969085c9537372f4ec55a8b2ebd8bc9d0454e97e4d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\nucleus\\field\\profile.hmc",
+      "bytes": 596243,
+      "sha256": "c07983992c26c22b00e361a9e0ef10e1d7d932dd32d514c12426b2aa2a53d532"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\intact\\field\\profile.hmc",
+      "bytes": 645398,
+      "sha256": "78389db997b0c57e802e9b52aa4d97020d432de702a8e7e975b5cd8c9b9bcd9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\exit\\field\\profile.hmc",
+      "bytes": 878859,
+      "sha256": "0fe34c0ef3eadf638217641b0ec03c10905f96ec4cf711de0bc400f2ea8da4e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\canal\\field\\profile.hmc",
+      "bytes": 534789,
+      "sha256": "1dac0c6509e1c2bc96b76ef4dd8cf072b4472902844cacb8a66319a55d2a571b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\profile.hmc",
+      "bytes": 2373875,
+      "sha256": "31425b71123d73e6482fcbfe191afd5d16a27903c684b29c2abfad4171db48fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.10d",
+      "bytes": 791168,
+      "sha256": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\c6-c7-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "69a04b7cef44950ec35dc9d7ddf069fac59b2075ea224556c1f0907c03e2b2ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\c6-c7-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "728dd33e079cd29eb4da6fdde7fcf7f628bf504d584bd6f3d03a330fba4eb9ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\c6.10d",
+      "bytes": 28672,
+      "sha256": "b64705d17357872163b454ee3b97586b971f8f2b0bfeb11393fd176bd9cc319f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\c7-t1-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "fc1ae77b74f0530e49898a5d19de90dd20a488821e295118ca79bd54592530ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\c7-t1-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "044ee950a2b13e5053a3f84d2712c0a1f3d3d25fbae24a6a4d44ceaa7a5adf5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\c7.10d",
+      "bytes": 30016,
+      "sha256": "9f0501b13edaf144d5dda11c514acc615ed60caa1cce8743c5a4a7de90381bd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "735807a6c1bd91701d274f9cc9ddd72e757efac57d3af691d3a463c3896e7b05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "fa443335f6cf73bd1a90e8fdb319215870280e8fc76340aa2f938944769dbae0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-c8-foraminal-epineurial-sleeve.10d",
+      "bytes": 9152,
+      "sha256": "294f34cf2e651f0fdadd488162afe46db9708f6047d6308f22b74e62f46e3841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c302cd45aaaa2c82612974a92d3f4a4072af052dedf88ccbfc69987e39944da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "c6d959ebd6485c75cd834760b5ffa866e8b169e2f37561c8b6b09c940b54c038"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-sibson-suprapleural-dome.10d",
+      "bytes": 14592,
+      "sha256": "84706eb8be5d3161a12a4a88a2243dba213e2d80da218de338f40f7a0f2c8852"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c67c31e7270ac039e00978090fc019a93dc6fcbe3b7e93c554431ad37c59f07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "239a9a4ed4be25701c8da6eeb1fa1a1e6f8a986c40dd05fe08df7241e910fc03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "842d176b1052cf549f803d65ffe5f3bf8631981f53b93b5869542f07988d639c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "cfaa52400ffd2a5d89e4a61545c01f115a19160e7552adb79e5abe4e581b365f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\left-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "653f95c968cf363745f4415e6252d072d8139a734853250b1cc56fb0fcdcaf0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\nuchal-to-supraspinous-ligament.10d",
+      "bytes": 9664,
+      "sha256": "56c8bce46902108c98bb1f26ad59e997fed4cb37690ded43d5692a97f5f9d550"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "76213b68265eac6021061d96caa1f7fb1be22a54c03eea7ca6e4453365583be7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "b589ae7ad7f4dddec217e18cec1944257779c4e86a6861571dd9142db5e60659"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-c8-foraminal-epineurial-sleeve.10d",
+      "bytes": 9216,
+      "sha256": "6a0c2a6fc68da85270e2a06add6b0c866709613b52ce13d0b873d005f26f12be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "7a64146c31f9a36d88111c460a8860c5dcd8297303563b1658b2fddd8b71d811"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "b2286849eaa728544746dfbab48549ca147f2c8c45d10ef3c813c5eb4d79e489"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-sibson-suprapleural-dome.10d",
+      "bytes": 14336,
+      "sha256": "9dee34b45bcb855b7959220ec765b363b6167b1b3592c56ddaf3ae2b1e56664e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "63dcb8797accff6b917d9c029fe1ad92d93181d16a216b164fbf0bc30ffde4cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "5505320eccffae801afb5282be3a4d6a2dea43fbd0cc19dae0dd7bb7fd3377d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "08a6d01ddb787a55ae82e6ae64500a981b0b60b9b0624b1439d49d1ed28bca4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "261a5d5ce88474db2a1b086ff928f3c5f01b918b8563b01421775b1795fc9972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\right-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "bb8df4f6b65f0865637e9d02588cfee1449fe37398eaa720ecc2d93918feb3d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t1-t2-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "560c3382394d1c4a9bea3b953d45214e83a6385cd618f63d58d95bf7b9c5fe88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t1-t2-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "bd3454dbdd2a75f3ab1e6e0305c12b460483e94e89475a65446b872fdb8f6c00"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t1.10d",
+      "bytes": 31360,
+      "sha256": "6f96d55410e0ddadc7264964bc8c13c7acbe8d703d98815cccae62213ba08ada"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t2-t3-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "908b51f2ffca66694b3325b7b1e1fd5c3566e7a216b03895d8ef8b3ecd23044e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t2-t3-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "911b2101b04d39c324716ecb57217033a901e8075c80cc7f2517b35a251e1211"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t2.10d",
+      "bytes": 30528,
+      "sha256": "34e21949ef89762f1730e9fb0fa33caeca201582ba7e98966da06008b86c34d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t3-t4-disc-annulus.10d",
+      "bytes": 25088,
+      "sha256": "7efb1e486ca952572f8a8bb48732f9c014f9da7f9004f8b24abcf326e849f190"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t3-t4-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "66bee65375ae45081a9d3c6846149c38f5626118227f6a9013c6850f5a40a0bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t3.10d",
+      "bytes": 30784,
+      "sha256": "3b2e8f33c764b9d75b80571be4b862ceb463b49feef4c84b5e066ede249d120c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t4-t5-disc-annulus.10d",
+      "bytes": 25408,
+      "sha256": "cac25329f49352d7393725fb26e402a68b87303fccfbda7d873abbd1a211ff24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t4-t5-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "de945cd33d3e0adef5e151d90b40b405ba63ec5274d64dbdd85ae8afce695ae6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t4.10d",
+      "bytes": 31360,
+      "sha256": "5a66f2cb371c3fcfddb1cf03a7c9dae4f3da4cd7735e7e77382e78598824a279"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\constituents\\t5.10d",
+      "bytes": 31872,
+      "sha256": "6019823a976b7e4d4b0f93301a72a247d0b917c2d7f7a73fb9642a9a7c4c71a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\motion\\c6-extension.10d",
+      "bytes": 28672,
+      "sha256": "7a0f5fdc1333051b18d58e05aa34a3697a093692f04322cc81cf85cb071bb129"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\motion\\c6-flexion.10d",
+      "bytes": 28672,
+      "sha256": "ba1052395d91585d473c99ac1a4d8129b57dcce4d5f4253a0b289bcfaff5280f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\motion\\c6-rest.10d",
+      "bytes": 28672,
+      "sha256": "b3142bda7b5cae1cd3bf81641a254025684207bed0b34b88eaa04a3a42e2cb0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\motion\\c7-extension.10d",
+      "bytes": 30272,
+      "sha256": "ab571fc1e3312365245660ad34c2bf1ca0b3312900cfb8de68ea94b29bd77ca5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\motion\\c7-flexion.10d",
+      "bytes": 30272,
+      "sha256": "e9dd23a469356522211b65fd0f871648a53e5363dc08b6874ee1a22283e3694d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\motion\\c7-rest.10d",
+      "bytes": 30016,
+      "sha256": "546275709d340387635fdf8b30f38effe15985dc1073e07f984a19c0bfbfeb5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\motion\\t1-extension.10d",
+      "bytes": 31360,
+      "sha256": "3c3d1299d0d15832e4a2ccf78c4e4046636992d1ec4cfb0b8e8078dc50e65527"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\motion\\t1-flexion.10d",
+      "bytes": 31360,
+      "sha256": "bd3e0ec34fef28f91ecab4914409ac70624c187ee9cb17f7243f5f0df975098c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\motion\\t1-rest.10d",
+      "bytes": 31360,
+      "sha256": "f1c732a10ef506c5b9f17af9a8dc862b443f8718c0b1f6e060ab1e31475f3e71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\registered\\canal.10d",
+      "bytes": 223872,
+      "sha256": "5eaac3fa060eb811422ca9058f4d2150d8d0495854dae792513ac405866bac3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\registered\\exit-neutral.10d",
+      "bytes": 313856,
+      "sha256": "863561152857ea54023323a57baa54f50fd2d2cb304043bfdb77fbdb5fd974db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\registered\\intact.10d",
+      "bytes": 274176,
+      "sha256": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\registered\\left-c8-dissection.10d",
+      "bytes": 126784,
+      "sha256": "99ace12916051975ef31f99d0a42f2c38e8696d19fcf0951c8f735b313667dbc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\registered\\left-c8-intact.10d",
+      "bytes": 129856,
+      "sha256": "07fe7ffe43f47172763b558a1c45dcc135463b7076be16bbb24db20166d52b95"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\registered\\nucleus.10d",
+      "bytes": 264128,
+      "sha256": "ca0956f6f16a0a3ade4826035cb03521b83d5748622778e56976dbcd078aa586"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\registered\\right-c8-dissection.10d",
+      "bytes": 126848,
+      "sha256": "edd85fe90033cc2474e2e15437cb6c63acc93d9fbf17be4d199f5fd88c9b1ca7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\registered\\right-c8-intact.10d",
+      "bytes": 129920,
+      "sha256": "a1e767abea14fd380f3407f819c49cd530d3270a2a62923333cd626b321fb4be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\registered\\whole.10d",
+      "bytes": 735104,
+      "sha256": "719262d392332483e09c7326add6c0c9896bca96fc66319471602fdc92c876fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\profile-assembly.10d",
+      "bytes": 718720,
+      "sha256": "738d4d96080af5a64b767ba1ab521325ef98ce0771da207e07b24496042b1fb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\c6-c7-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "69a04b7cef44950ec35dc9d7ddf069fac59b2075ea224556c1f0907c03e2b2ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\c6-c7-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "728dd33e079cd29eb4da6fdde7fcf7f628bf504d584bd6f3d03a330fba4eb9ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\c6.10d",
+      "bytes": 28672,
+      "sha256": "b64705d17357872163b454ee3b97586b971f8f2b0bfeb11393fd176bd9cc319f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\c7-t1-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "fc1ae77b74f0530e49898a5d19de90dd20a488821e295118ca79bd54592530ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\c7-t1-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "044ee950a2b13e5053a3f84d2712c0a1f3d3d25fbae24a6a4d44ceaa7a5adf5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\c7.10d",
+      "bytes": 30016,
+      "sha256": "9f0501b13edaf144d5dda11c514acc615ed60caa1cce8743c5a4a7de90381bd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "735807a6c1bd91701d274f9cc9ddd72e757efac57d3af691d3a463c3896e7b05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "fa443335f6cf73bd1a90e8fdb319215870280e8fc76340aa2f938944769dbae0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-c8-foraminal-epineurial-sleeve.10d",
+      "bytes": 9152,
+      "sha256": "294f34cf2e651f0fdadd488162afe46db9708f6047d6308f22b74e62f46e3841"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c302cd45aaaa2c82612974a92d3f4a4072af052dedf88ccbfc69987e39944da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "c6d959ebd6485c75cd834760b5ffa866e8b169e2f37561c8b6b09c940b54c038"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-sibson-suprapleural-dome.10d",
+      "bytes": 14592,
+      "sha256": "84706eb8be5d3161a12a4a88a2243dba213e2d80da218de338f40f7a0f2c8852"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c67c31e7270ac039e00978090fc019a93dc6fcbe3b7e93c554431ad37c59f07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "239a9a4ed4be25701c8da6eeb1fa1a1e6f8a986c40dd05fe08df7241e910fc03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "842d176b1052cf549f803d65ffe5f3bf8631981f53b93b5869542f07988d639c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "cfaa52400ffd2a5d89e4a61545c01f115a19160e7552adb79e5abe4e581b365f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\left-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "653f95c968cf363745f4415e6252d072d8139a734853250b1cc56fb0fcdcaf0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\nuchal-to-supraspinous-ligament.10d",
+      "bytes": 9664,
+      "sha256": "56c8bce46902108c98bb1f26ad59e997fed4cb37690ded43d5692a97f5f9d550"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "76213b68265eac6021061d96caa1f7fb1be22a54c03eea7ca6e4453365583be7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "b589ae7ad7f4dddec217e18cec1944257779c4e86a6861571dd9142db5e60659"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-c8-foraminal-epineurial-sleeve.10d",
+      "bytes": 9216,
+      "sha256": "6a0c2a6fc68da85270e2a06add6b0c866709613b52ce13d0b873d005f26f12be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "7a64146c31f9a36d88111c460a8860c5dcd8297303563b1658b2fddd8b71d811"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "b2286849eaa728544746dfbab48549ca147f2c8c45d10ef3c813c5eb4d79e489"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-sibson-suprapleural-dome.10d",
+      "bytes": 14336,
+      "sha256": "9dee34b45bcb855b7959220ec765b363b6167b1b3592c56ddaf3ae2b1e56664e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "63dcb8797accff6b917d9c029fe1ad92d93181d16a216b164fbf0bc30ffde4cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "5505320eccffae801afb5282be3a4d6a2dea43fbd0cc19dae0dd7bb7fd3377d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "08a6d01ddb787a55ae82e6ae64500a981b0b60b9b0624b1439d49d1ed28bca4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "261a5d5ce88474db2a1b086ff928f3c5f01b918b8563b01421775b1795fc9972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\right-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "bb8df4f6b65f0865637e9d02588cfee1449fe37398eaa720ecc2d93918feb3d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t1-t2-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "560c3382394d1c4a9bea3b953d45214e83a6385cd618f63d58d95bf7b9c5fe88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t1-t2-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "bd3454dbdd2a75f3ab1e6e0305c12b460483e94e89475a65446b872fdb8f6c00"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t1.10d",
+      "bytes": 31360,
+      "sha256": "6f96d55410e0ddadc7264964bc8c13c7acbe8d703d98815cccae62213ba08ada"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t2-t3-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "908b51f2ffca66694b3325b7b1e1fd5c3566e7a216b03895d8ef8b3ecd23044e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t2-t3-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "911b2101b04d39c324716ecb57217033a901e8075c80cc7f2517b35a251e1211"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t2.10d",
+      "bytes": 30528,
+      "sha256": "34e21949ef89762f1730e9fb0fa33caeca201582ba7e98966da06008b86c34d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t3-t4-disc-annulus.10d",
+      "bytes": 25088,
+      "sha256": "7efb1e486ca952572f8a8bb48732f9c014f9da7f9004f8b24abcf326e849f190"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t3-t4-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "66bee65375ae45081a9d3c6846149c38f5626118227f6a9013c6850f5a40a0bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t3.10d",
+      "bytes": 30784,
+      "sha256": "3b2e8f33c764b9d75b80571be4b862ceb463b49feef4c84b5e066ede249d120c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t4-t5-disc-annulus.10d",
+      "bytes": 25408,
+      "sha256": "cac25329f49352d7393725fb26e402a68b87303fccfbda7d873abbd1a211ff24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t4-t5-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "de945cd33d3e0adef5e151d90b40b405ba63ec5274d64dbdd85ae8afce695ae6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t4.10d",
+      "bytes": 31360,
+      "sha256": "5a66f2cb371c3fcfddb1cf03a7c9dae4f3da4cd7735e7e77382e78598824a279"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\raw\\export\\constituents\\t5.10d",
+      "bytes": 31872,
+      "sha256": "6019823a976b7e4d4b0f93301a72a247d0b917c2d7f7a73fb9642a9a7c4c71a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\field\\export\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.10d",
+      "bytes": 756032,
+      "sha256": "4d55c743caf69ce39bcc99d1500b4d4e7540ef8536998da551a4bc982a6f22b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\field\\export\\profile-assembly.10d",
+      "bytes": 718720,
+      "sha256": "738d4d96080af5a64b767ba1ab521325ef98ce0771da207e07b24496042b1fb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\whole\\field\\export\\section-source.10d",
+      "bytes": 735104,
+      "sha256": "719262d392332483e09c7326add6c0c9896bca96fc66319471602fdc92c876fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\right-c8-intact\\field\\export\\profile-assembly.10d",
+      "bytes": 17216,
+      "sha256": "42c3502f07b1b03e57478567f8dca31c2e2ab989b0cf9102db52e3a14bd9d2e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\right-c8-intact\\field\\export\\section-source.10d",
+      "bytes": 129920,
+      "sha256": "a1e767abea14fd380f3407f819c49cd530d3270a2a62923333cd626b321fb4be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\right-c8-dissection\\field\\export\\profile-assembly.10d",
+      "bytes": 12224,
+      "sha256": "8dbc3534756f61ba3caebd199df33b8a5495d54a9c8afd8225634cdcb79dc7ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\right-c8-dissection\\field\\export\\section-source.10d",
+      "bytes": 126848,
+      "sha256": "edd85fe90033cc2474e2e15437cb6c63acc93d9fbf17be4d199f5fd88c9b1ca7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\pose\\export\\c6-extension.10d",
+      "bytes": 28672,
+      "sha256": "7a0f5fdc1333051b18d58e05aa34a3697a093692f04322cc81cf85cb071bb129"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\pose\\export\\c6-flexion.10d",
+      "bytes": 28672,
+      "sha256": "ba1052395d91585d473c99ac1a4d8129b57dcce4d5f4253a0b289bcfaff5280f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\pose\\export\\c6-rest.10d",
+      "bytes": 28672,
+      "sha256": "b3142bda7b5cae1cd3bf81641a254025684207bed0b34b88eaa04a3a42e2cb0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\pose\\export\\c7-extension.10d",
+      "bytes": 30272,
+      "sha256": "ab571fc1e3312365245660ad34c2bf1ca0b3312900cfb8de68ea94b29bd77ca5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\pose\\export\\c7-flexion.10d",
+      "bytes": 30272,
+      "sha256": "e9dd23a469356522211b65fd0f871648a53e5363dc08b6874ee1a22283e3694d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\pose\\export\\c7-rest.10d",
+      "bytes": 30016,
+      "sha256": "546275709d340387635fdf8b30f38effe15985dc1073e07f984a19c0bfbfeb5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\pose\\export\\t1-extension.10d",
+      "bytes": 31360,
+      "sha256": "3c3d1299d0d15832e4a2ccf78c4e4046636992d1ec4cfb0b8e8078dc50e65527"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\pose\\export\\t1-flexion.10d",
+      "bytes": 31360,
+      "sha256": "bd3e0ec34fef28f91ecab4914409ac70624c187ee9cb17f7243f5f0df975098c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\pose\\export\\t1-rest.10d",
+      "bytes": 31360,
+      "sha256": "f1c732a10ef506c5b9f17af9a8dc862b443f8718c0b1f6e060ab1e31475f3e71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\nucleus\\field\\export\\profile-assembly.10d",
+      "bytes": 32576,
+      "sha256": "10243ad89122c32cf3375b495132cb0666c35a6c7e5c9fa916503e79b2747cc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\nucleus\\field\\export\\section-source.10d",
+      "bytes": 264128,
+      "sha256": "ca0956f6f16a0a3ade4826035cb03521b83d5748622778e56976dbcd078aa586"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\left-c8-intact\\field\\export\\profile-assembly.10d",
+      "bytes": 17152,
+      "sha256": "874c57dbeb9506fc0525d1f8b2956b0ca82e3a48c57ecf1fee91e3a7c9b9fdb7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\left-c8-intact\\field\\export\\section-source.10d",
+      "bytes": 129856,
+      "sha256": "07fe7ffe43f47172763b558a1c45dcc135463b7076be16bbb24db20166d52b95"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\left-c8-dissection\\field\\export\\profile-assembly.10d",
+      "bytes": 12096,
+      "sha256": "15ccdacb50ec85b1d44ff1d93a6195dae075fe0a7a809e17d4f63c8005a9502e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\left-c8-dissection\\field\\export\\section-source.10d",
+      "bytes": 126784,
+      "sha256": "99ace12916051975ef31f99d0a42f2c38e8696d19fcf0951c8f735b313667dbc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\intact\\field\\export\\profile-assembly.10d",
+      "bytes": 47680,
+      "sha256": "1049a826bd13089f3a1b03a742e5ad5842dfdb68f1a2519e2a3abb34144b6ff6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\intact\\field\\export\\section-source.10d",
+      "bytes": 274176,
+      "sha256": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\exit-neutral\\field\\export\\profile-assembly.10d",
+      "bytes": 171776,
+      "sha256": "9419d32a94a821c6e590accc972fcedd94c820c43345da0f34f1a5a35581953e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\exit-neutral\\field\\export\\section-source.10d",
+      "bytes": 313856,
+      "sha256": "863561152857ea54023323a57baa54f50fd2d2cb304043bfdb77fbdb5fd974db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\exit\\field\\export\\profile-assembly.10d",
+      "bytes": 171776,
+      "sha256": "9419d32a94a821c6e590accc972fcedd94c820c43345da0f34f1a5a35581953e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\exit\\field\\export\\section-source.10d",
+      "bytes": 313856,
+      "sha256": "7db30d2fa1036e913d565b6b1334976724a62d31e371c1f71d81bc1830a52a57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\canal\\field\\export\\profile-assembly.10d",
+      "bytes": 42624,
+      "sha256": "2738b24fdfc67dd99fc5fd2e9004ebcf39c95a1dcc2e0ea2b196f2f011d105b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\canal\\field\\export\\section-source.10d",
+      "bytes": 223872,
+      "sha256": "5eaac3fa060eb811422ca9058f4d2150d8d0495854dae792513ac405866bac3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\profile-assembly.10d",
+      "bytes": 700096,
+      "sha256": "5b2c5548e33227feccd94124948f91ae27cb61a9f5b5718114d11f61bbde3f47"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\c6-c7-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "69a04b7cef44950ec35dc9d7ddf069fac59b2075ea224556c1f0907c03e2b2ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\c6-c7-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "728dd33e079cd29eb4da6fdde7fcf7f628bf504d584bd6f3d03a330fba4eb9ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\c6.10d",
+      "bytes": 28672,
+      "sha256": "b64705d17357872163b454ee3b97586b971f8f2b0bfeb11393fd176bd9cc319f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\c7-t1-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "fc1ae77b74f0530e49898a5d19de90dd20a488821e295118ca79bd54592530ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\c7-t1-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "044ee950a2b13e5053a3f84d2712c0a1f3d3d25fbae24a6a4d44ceaa7a5adf5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\c7.10d",
+      "bytes": 30016,
+      "sha256": "9f0501b13edaf144d5dda11c514acc615ed60caa1cce8743c5a4a7de90381bd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\left-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "735807a6c1bd91701d274f9cc9ddd72e757efac57d3af691d3a463c3896e7b05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\left-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "fa443335f6cf73bd1a90e8fdb319215870280e8fc76340aa2f938944769dbae0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\left-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c302cd45aaaa2c82612974a92d3f4a4072af052dedf88ccbfc69987e39944da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\left-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "c6d959ebd6485c75cd834760b5ffa866e8b169e2f37561c8b6b09c940b54c038"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\left-sibson-suprapleural-dome.10d",
+      "bytes": 14592,
+      "sha256": "84706eb8be5d3161a12a4a88a2243dba213e2d80da218de338f40f7a0f2c8852"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\left-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c67c31e7270ac039e00978090fc019a93dc6fcbe3b7e93c554431ad37c59f07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\left-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "239a9a4ed4be25701c8da6eeb1fa1a1e6f8a986c40dd05fe08df7241e910fc03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\left-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "842d176b1052cf549f803d65ffe5f3bf8631981f53b93b5869542f07988d639c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\left-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "cfaa52400ffd2a5d89e4a61545c01f115a19160e7552adb79e5abe4e581b365f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\left-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "653f95c968cf363745f4415e6252d072d8139a734853250b1cc56fb0fcdcaf0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\nuchal-to-supraspinous-ligament.10d",
+      "bytes": 9664,
+      "sha256": "56c8bce46902108c98bb1f26ad59e997fed4cb37690ded43d5692a97f5f9d550"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\right-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "76213b68265eac6021061d96caa1f7fb1be22a54c03eea7ca6e4453365583be7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\right-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "b589ae7ad7f4dddec217e18cec1944257779c4e86a6861571dd9142db5e60659"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\right-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "7a64146c31f9a36d88111c460a8860c5dcd8297303563b1658b2fddd8b71d811"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\right-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "b2286849eaa728544746dfbab48549ca147f2c8c45d10ef3c813c5eb4d79e489"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\right-sibson-suprapleural-dome.10d",
+      "bytes": 14336,
+      "sha256": "9dee34b45bcb855b7959220ec765b363b6167b1b3592c56ddaf3ae2b1e56664e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\right-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "63dcb8797accff6b917d9c029fe1ad92d93181d16a216b164fbf0bc30ffde4cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\right-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "5505320eccffae801afb5282be3a4d6a2dea43fbd0cc19dae0dd7bb7fd3377d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\right-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "08a6d01ddb787a55ae82e6ae64500a981b0b60b9b0624b1439d49d1ed28bca4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\right-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "261a5d5ce88474db2a1b086ff928f3c5f01b918b8563b01421775b1795fc9972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\right-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "bb8df4f6b65f0865637e9d02588cfee1449fe37398eaa720ecc2d93918feb3d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t1-t2-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "560c3382394d1c4a9bea3b953d45214e83a6385cd618f63d58d95bf7b9c5fe88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t1-t2-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "bd3454dbdd2a75f3ab1e6e0305c12b460483e94e89475a65446b872fdb8f6c00"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t1.10d",
+      "bytes": 31360,
+      "sha256": "6f96d55410e0ddadc7264964bc8c13c7acbe8d703d98815cccae62213ba08ada"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t2-t3-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "908b51f2ffca66694b3325b7b1e1fd5c3566e7a216b03895d8ef8b3ecd23044e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t2-t3-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "911b2101b04d39c324716ecb57217033a901e8075c80cc7f2517b35a251e1211"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t2.10d",
+      "bytes": 30528,
+      "sha256": "34e21949ef89762f1730e9fb0fa33caeca201582ba7e98966da06008b86c34d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t3-t4-disc-annulus.10d",
+      "bytes": 25088,
+      "sha256": "7efb1e486ca952572f8a8bb48732f9c014f9da7f9004f8b24abcf326e849f190"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t3-t4-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "66bee65375ae45081a9d3c6846149c38f5626118227f6a9013c6850f5a40a0bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t3.10d",
+      "bytes": 30784,
+      "sha256": "3b2e8f33c764b9d75b80571be4b862ceb463b49feef4c84b5e066ede249d120c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t4-t5-disc-annulus.10d",
+      "bytes": 25408,
+      "sha256": "cac25329f49352d7393725fb26e402a68b87303fccfbda7d873abbd1a211ff24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t4-t5-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "de945cd33d3e0adef5e151d90b40b405ba63ec5274d64dbdd85ae8afce695ae6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t4.10d",
+      "bytes": 31360,
+      "sha256": "5a66f2cb371c3fcfddb1cf03a7c9dae4f3da4cd7735e7e77382e78598824a279"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\raw\\export\\constituents\\t5.10d",
+      "bytes": 31872,
+      "sha256": "6019823a976b7e4d4b0f93301a72a247d0b917c2d7f7a73fb9642a9a7c4c71a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\field\\export\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.10d",
+      "bytes": 743104,
+      "sha256": "a8166d7654734906d47fd372a35ce3b52bb8e198f4293fbacf6c9e881e365b23"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\field\\export\\profile-assembly.10d",
+      "bytes": 700096,
+      "sha256": "5b2c5548e33227feccd94124948f91ae27cb61a9f5b5718114d11f61bbde3f47"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\whole\\field\\export\\section-source.10d",
+      "bytes": 723072,
+      "sha256": "c1a9fd2b54d12c10567ffc34827d090b5394af010d40f3489a1d8a3ef63ad3da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\nucleus\\field\\export\\profile-assembly.10d",
+      "bytes": 32576,
+      "sha256": "10243ad89122c32cf3375b495132cb0666c35a6c7e5c9fa916503e79b2747cc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\nucleus\\field\\export\\section-source.10d",
+      "bytes": 264128,
+      "sha256": "ca0956f6f16a0a3ade4826035cb03521b83d5748622778e56976dbcd078aa586"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\intact\\field\\export\\profile-assembly.10d",
+      "bytes": 47680,
+      "sha256": "1049a826bd13089f3a1b03a742e5ad5842dfdb68f1a2519e2a3abb34144b6ff6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\intact\\field\\export\\section-source.10d",
+      "bytes": 274176,
+      "sha256": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\exit\\field\\export\\profile-assembly.10d",
+      "bytes": 153088,
+      "sha256": "ba0e470b8a560508ca988a8289f59bf275d94f83c625f392b9e1f34758f076c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\exit\\field\\export\\section-source.10d",
+      "bytes": 301760,
+      "sha256": "527900648b077896ce6b2e693e53bfdaa882414bf262a64c47352ca819b3b122"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\canal\\field\\export\\profile-assembly.10d",
+      "bytes": 42624,
+      "sha256": "2738b24fdfc67dd99fc5fd2e9004ebcf39c95a1dcc2e0ea2b196f2f011d105b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-d\\canal\\field\\export\\section-source.10d",
+      "bytes": 223872,
+      "sha256": "5eaac3fa060eb811422ca9058f4d2150d8d0495854dae792513ac405866bac3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\profile-assembly.10d",
+      "bytes": 700352,
+      "sha256": "e407c9688d6ee64db585c35709f29ea86927ff5bfaf3afbe6ead4de30423df69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\c6-c7-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "69a04b7cef44950ec35dc9d7ddf069fac59b2075ea224556c1f0907c03e2b2ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\c6-c7-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "728dd33e079cd29eb4da6fdde7fcf7f628bf504d584bd6f3d03a330fba4eb9ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\c6.10d",
+      "bytes": 28672,
+      "sha256": "b64705d17357872163b454ee3b97586b971f8f2b0bfeb11393fd176bd9cc319f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\c7-t1-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "fc1ae77b74f0530e49898a5d19de90dd20a488821e295118ca79bd54592530ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\c7-t1-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "044ee950a2b13e5053a3f84d2712c0a1f3d3d25fbae24a6a4d44ceaa7a5adf5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\c7.10d",
+      "bytes": 30016,
+      "sha256": "9f0501b13edaf144d5dda11c514acc615ed60caa1cce8743c5a4a7de90381bd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\left-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "735807a6c1bd91701d274f9cc9ddd72e757efac57d3af691d3a463c3896e7b05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\left-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "fa443335f6cf73bd1a90e8fdb319215870280e8fc76340aa2f938944769dbae0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\left-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c302cd45aaaa2c82612974a92d3f4a4072af052dedf88ccbfc69987e39944da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\left-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "c6d959ebd6485c75cd834760b5ffa866e8b169e2f37561c8b6b09c940b54c038"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\left-sibson-suprapleural-dome.10d",
+      "bytes": 14592,
+      "sha256": "84706eb8be5d3161a12a4a88a2243dba213e2d80da218de338f40f7a0f2c8852"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\left-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c67c31e7270ac039e00978090fc019a93dc6fcbe3b7e93c554431ad37c59f07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\left-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "239a9a4ed4be25701c8da6eeb1fa1a1e6f8a986c40dd05fe08df7241e910fc03"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\left-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "842d176b1052cf549f803d65ffe5f3bf8631981f53b93b5869542f07988d639c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\left-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "cfaa52400ffd2a5d89e4a61545c01f115a19160e7552adb79e5abe4e581b365f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\left-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "653f95c968cf363745f4415e6252d072d8139a734853250b1cc56fb0fcdcaf0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\nuchal-to-supraspinous-ligament.10d",
+      "bytes": 9664,
+      "sha256": "166f860f3f41c05338bb1ba0f652fd270088956f4f02f8ed81ffae24a22ecf05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\right-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "76213b68265eac6021061d96caa1f7fb1be22a54c03eea7ca6e4453365583be7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\right-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "b589ae7ad7f4dddec217e18cec1944257779c4e86a6861571dd9142db5e60659"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\right-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "7a64146c31f9a36d88111c460a8860c5dcd8297303563b1658b2fddd8b71d811"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\right-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "b2286849eaa728544746dfbab48549ca147f2c8c45d10ef3c813c5eb4d79e489"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\right-sibson-suprapleural-dome.10d",
+      "bytes": 14336,
+      "sha256": "9dee34b45bcb855b7959220ec765b363b6167b1b3592c56ddaf3ae2b1e56664e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\right-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "63dcb8797accff6b917d9c029fe1ad92d93181d16a216b164fbf0bc30ffde4cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\right-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "5505320eccffae801afb5282be3a4d6a2dea43fbd0cc19dae0dd7bb7fd3377d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\right-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "08a6d01ddb787a55ae82e6ae64500a981b0b60b9b0624b1439d49d1ed28bca4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\right-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "261a5d5ce88474db2a1b086ff928f3c5f01b918b8563b01421775b1795fc9972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\right-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 6656,
+      "sha256": "bb8df4f6b65f0865637e9d02588cfee1449fe37398eaa720ecc2d93918feb3d7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t1-t2-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "560c3382394d1c4a9bea3b953d45214e83a6385cd618f63d58d95bf7b9c5fe88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t1-t2-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "bd3454dbdd2a75f3ab1e6e0305c12b460483e94e89475a65446b872fdb8f6c00"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t1.10d",
+      "bytes": 31360,
+      "sha256": "6f96d55410e0ddadc7264964bc8c13c7acbe8d703d98815cccae62213ba08ada"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t2-t3-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "908b51f2ffca66694b3325b7b1e1fd5c3566e7a216b03895d8ef8b3ecd23044e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t2-t3-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "911b2101b04d39c324716ecb57217033a901e8075c80cc7f2517b35a251e1211"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t2.10d",
+      "bytes": 30528,
+      "sha256": "34e21949ef89762f1730e9fb0fa33caeca201582ba7e98966da06008b86c34d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t3-t4-disc-annulus.10d",
+      "bytes": 25088,
+      "sha256": "7efb1e486ca952572f8a8bb48732f9c014f9da7f9004f8b24abcf326e849f190"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t3-t4-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "66bee65375ae45081a9d3c6846149c38f5626118227f6a9013c6850f5a40a0bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t3.10d",
+      "bytes": 30784,
+      "sha256": "3b2e8f33c764b9d75b80571be4b862ceb463b49feef4c84b5e066ede249d120c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t4-t5-disc-annulus.10d",
+      "bytes": 25408,
+      "sha256": "cac25329f49352d7393725fb26e402a68b87303fccfbda7d873abbd1a211ff24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t4-t5-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "de945cd33d3e0adef5e151d90b40b405ba63ec5274d64dbdd85ae8afce695ae6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t4.10d",
+      "bytes": 31360,
+      "sha256": "5a66f2cb371c3fcfddb1cf03a7c9dae4f3da4cd7735e7e77382e78598824a279"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-c\\whole\\raw\\export\\constituents\\t5.10d",
+      "bytes": 31872,
+      "sha256": "6019823a976b7e4d4b0f93301a72a247d0b917c2d7f7a73fb9642a9a7c4c71a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\profile-assembly.10d",
+      "bytes": 667968,
+      "sha256": "4c14d1745e4bb224bb071c60819c4710fb289bee45b448945013c0f252452996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\c6-c7-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "69a04b7cef44950ec35dc9d7ddf069fac59b2075ea224556c1f0907c03e2b2ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\c6-c7-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "728dd33e079cd29eb4da6fdde7fcf7f628bf504d584bd6f3d03a330fba4eb9ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\c6.10d",
+      "bytes": 28672,
+      "sha256": "b64705d17357872163b454ee3b97586b971f8f2b0bfeb11393fd176bd9cc319f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\c7-t1-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "fc1ae77b74f0530e49898a5d19de90dd20a488821e295118ca79bd54592530ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\c7-t1-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "044ee950a2b13e5053a3f84d2712c0a1f3d3d25fbae24a6a4d44ceaa7a5adf5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\c7.10d",
+      "bytes": 30016,
+      "sha256": "9f0501b13edaf144d5dda11c514acc615ed60caa1cce8743c5a4a7de90381bd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\left-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "91f4126caf74917a510c71a9b99be236d6e79e74f0b1e70d789641361db576e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\left-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "8b88d7bc8453f8cb61004b02e2150b0492fe5c3a1911d0bac65c23169a464fd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\left-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c302cd45aaaa2c82612974a92d3f4a4072af052dedf88ccbfc69987e39944da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\left-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "c6d959ebd6485c75cd834760b5ffa866e8b169e2f37561c8b6b09c940b54c038"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\left-sibson-suprapleural-dome.10d",
+      "bytes": 15168,
+      "sha256": "71e34ec470ddb15dcec405c802ee79f5ae1591481c8fa391ee40167225641a57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\left-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c67c31e7270ac039e00978090fc019a93dc6fcbe3b7e93c554431ad37c59f07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\left-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "58e375b6fc143ad4615a63fbb9ff0d511f8fcfade4211b73a2ff9606b9ad8a93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\left-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "415d94cf752ea578a1b571c41c706b262079ae4206883d2a7264fe8f9c868069"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\left-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "53c7563d2d7d0da7bdad0718e36baec17bd9a9573ea922f8d195ec6a15876f9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\left-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "f457cd87965d75c5ca8fac9d58f41819d0388e8d9ace82352c03362a6d4f6e0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\nuchal-to-supraspinous-ligament.10d",
+      "bytes": 7488,
+      "sha256": "aad76988d969b8c749daa61c7a572c37f6cc0c1410d94564a4da5e87b280b472"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\right-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "0349a2ed7c4c390575cb6494ef13f850b43056082289d0f7631b3c5f316bfabd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\right-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "09b15e6ffd0c654aa4042e603505d93c3f30baaac367a990a6426bdd6b9d5b84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\right-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "7a64146c31f9a36d88111c460a8860c5dcd8297303563b1658b2fddd8b71d811"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\right-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "b2286849eaa728544746dfbab48549ca147f2c8c45d10ef3c813c5eb4d79e489"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\right-sibson-suprapleural-dome.10d",
+      "bytes": 14912,
+      "sha256": "136176c84c7e0873cd9729c588907116f82a8cc17ffb52a6a11c1090589cc3f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\right-t1-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "63dcb8797accff6b917d9c029fe1ad92d93181d16a216b164fbf0bc30ffde4cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\right-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "f77da93099f76b77f4f8052e0dbfe5b3e0dcb5071b49766398c1ffdce400ed29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\right-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "252816aeadc3c7038237564f3c8d589383298f1360c37e7a5a5505663b7a34c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\right-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "2a4152f1681c8f30e69c009215768e56d0db95c98df1f18e59d0e47acd067f1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\right-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "698da9df8cd9433ee6409aea3cc5cf00b7fd9625cd17c67eec5e4236074320e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t1-t2-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "560c3382394d1c4a9bea3b953d45214e83a6385cd618f63d58d95bf7b9c5fe88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t1-t2-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "bd3454dbdd2a75f3ab1e6e0305c12b460483e94e89475a65446b872fdb8f6c00"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t1.10d",
+      "bytes": 31360,
+      "sha256": "6f96d55410e0ddadc7264964bc8c13c7acbe8d703d98815cccae62213ba08ada"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t2-t3-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "908b51f2ffca66694b3325b7b1e1fd5c3566e7a216b03895d8ef8b3ecd23044e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t2-t3-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "911b2101b04d39c324716ecb57217033a901e8075c80cc7f2517b35a251e1211"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t2.10d",
+      "bytes": 30528,
+      "sha256": "34e21949ef89762f1730e9fb0fa33caeca201582ba7e98966da06008b86c34d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t3-t4-disc-annulus.10d",
+      "bytes": 25088,
+      "sha256": "7efb1e486ca952572f8a8bb48732f9c014f9da7f9004f8b24abcf326e849f190"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t3-t4-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "66bee65375ae45081a9d3c6846149c38f5626118227f6a9013c6850f5a40a0bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t3.10d",
+      "bytes": 30784,
+      "sha256": "3b2e8f33c764b9d75b80571be4b862ceb463b49feef4c84b5e066ede249d120c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t4-t5-disc-annulus.10d",
+      "bytes": 25408,
+      "sha256": "cac25329f49352d7393725fb26e402a68b87303fccfbda7d873abbd1a211ff24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t4-t5-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "de945cd33d3e0adef5e151d90b40b405ba63ec5274d64dbdd85ae8afce695ae6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t4.10d",
+      "bytes": 31360,
+      "sha256": "5a66f2cb371c3fcfddb1cf03a7c9dae4f3da4cd7735e7e77382e78598824a279"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\raw\\export\\constituents\\t5.10d",
+      "bytes": 31872,
+      "sha256": "6019823a976b7e4d4b0f93301a72a247d0b917c2d7f7a73fb9642a9a7c4c71a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\field\\export\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.10d",
+      "bytes": 716992,
+      "sha256": "8427e91cd20e087a172773af0dd40779f556994b902796e87250d46757d0372b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\field\\export\\profile-assembly.10d",
+      "bytes": 667968,
+      "sha256": "4c14d1745e4bb224bb071c60819c4710fb289bee45b448945013c0f252452996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\whole\\field\\export\\section-source.10d",
+      "bytes": 696960,
+      "sha256": "f47785234130b65605dcac42622d2d7e45f5376f7ec94ba7ce48b96cbf52f479"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\nucleus\\field\\export\\profile-assembly.10d",
+      "bytes": 32576,
+      "sha256": "10243ad89122c32cf3375b495132cb0666c35a6c7e5c9fa916503e79b2747cc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\nucleus\\field\\export\\section-source.10d",
+      "bytes": 264128,
+      "sha256": "ca0956f6f16a0a3ade4826035cb03521b83d5748622778e56976dbcd078aa586"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\intact\\field\\export\\profile-assembly.10d",
+      "bytes": 47680,
+      "sha256": "1049a826bd13089f3a1b03a742e5ad5842dfdb68f1a2519e2a3abb34144b6ff6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\intact\\field\\export\\section-source.10d",
+      "bytes": 274176,
+      "sha256": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\exit\\field\\export\\profile-assembly.10d",
+      "bytes": 149312,
+      "sha256": "aa12e576695dde7d76f43afd31e1cf5837c1999242e76f374d1d6a3e7f71841b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\exit\\field\\export\\section-source.10d",
+      "bytes": 299136,
+      "sha256": "919d069630e0609b00bcf468611fbfd836e1c0f5d5c8d5e1f333f75eabc9ee9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\canal\\field\\export\\profile-assembly.10d",
+      "bytes": 42624,
+      "sha256": "2738b24fdfc67dd99fc5fd2e9004ebcf39c95a1dcc2e0ea2b196f2f011d105b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-b\\canal\\field\\export\\section-source.10d",
+      "bytes": 223872,
+      "sha256": "5eaac3fa060eb811422ca9058f4d2150d8d0495854dae792513ac405866bac3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\profile-assembly.10d",
+      "bytes": 649920,
+      "sha256": "9c65d0e0485786155112e053b7479fbb1c829afdffa92bbf4579cf052741b9d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\c6-c7-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "69a04b7cef44950ec35dc9d7ddf069fac59b2075ea224556c1f0907c03e2b2ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\c6-c7-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "728dd33e079cd29eb4da6fdde7fcf7f628bf504d584bd6f3d03a330fba4eb9ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\c6.10d",
+      "bytes": 28672,
+      "sha256": "e722cea9b93441c832ce59940e685de8e09ba00f18f7fcf2320e0d6ae9838188"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\c7-t1-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "fc1ae77b74f0530e49898a5d19de90dd20a488821e295118ca79bd54592530ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\c7-t1-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "044ee950a2b13e5053a3f84d2712c0a1f3d3d25fbae24a6a4d44ceaa7a5adf5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\c7.10d",
+      "bytes": 30016,
+      "sha256": "138d5adee170bb3661bf4911b7508aa0652bc57a1825a462440a35a24ae02f65"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\left-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "91f4126caf74917a510c71a9b99be236d6e79e74f0b1e70d789641361db576e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\left-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "8b88d7bc8453f8cb61004b02e2150b0492fe5c3a1911d0bac65c23169a464fd9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\left-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "6c302cd45aaaa2c82612974a92d3f4a4072af052dedf88ccbfc69987e39944da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\left-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "c6d959ebd6485c75cd834760b5ffa866e8b169e2f37561c8b6b09c940b54c038"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\left-sibson-suprapleural-dome.10d",
+      "bytes": 15680,
+      "sha256": "531a9d654fc1845ed6486daf2d91c1f18f60214b40b1166d96d07989c0996356"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\left-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "58e375b6fc143ad4615a63fbb9ff0d511f8fcfade4211b73a2ff9606b9ad8a93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\left-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "415d94cf752ea578a1b571c41c706b262079ae4206883d2a7264fe8f9c868069"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\left-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "53c7563d2d7d0da7bdad0718e36baec17bd9a9573ea922f8d195ec6a15876f9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\left-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "f457cd87965d75c5ca8fac9d58f41819d0388e8d9ace82352c03362a6d4f6e0f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\nuchal-to-supraspinous-ligament.10d",
+      "bytes": 7488,
+      "sha256": "aad76988d969b8c749daa61c7a572c37f6cc0c1410d94564a4da5e87b280b472"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\right-c6-c7-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "0349a2ed7c4c390575cb6494ef13f850b43056082289d0f7631b3c5f316bfabd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\right-c7-t1-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "09b15e6ffd0c654aa4042e603505d93c3f30baaac367a990a6426bdd6b9d5b84"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\right-c8-spinal-nerve-and-ganglion.10d",
+      "bytes": 9280,
+      "sha256": "7a64146c31f9a36d88111c460a8860c5dcd8297303563b1658b2fddd8b71d811"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\right-first-rib.10d",
+      "bytes": 16320,
+      "sha256": "b2286849eaa728544746dfbab48549ca147f2c8c45d10ef3c813c5eb4d79e489"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\right-sibson-suprapleural-dome.10d",
+      "bytes": 15936,
+      "sha256": "a1f42e2ad87cb68931cebad79e58e60809998a4970c48ec777c8d19a628c97d1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\right-t1-t2-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "f77da93099f76b77f4f8052e0dbfe5b3e0dcb5071b49766398c1ffdce400ed29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\right-t2-t3-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "252816aeadc3c7038237564f3c8d589383298f1360c37e7a5a5505663b7a34c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\right-t3-t4-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "2a4152f1681c8f30e69c009215768e56d0db95c98df1f18e59d0e47acd067f1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\right-t4-t5-zygapophyseal-capsule.10d",
+      "bytes": 5312,
+      "sha256": "698da9df8cd9433ee6409aea3cc5cf00b7fd9625cd17c67eec5e4236074320e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t1-t2-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "560c3382394d1c4a9bea3b953d45214e83a6385cd618f63d58d95bf7b9c5fe88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t1-t2-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "bd3454dbdd2a75f3ab1e6e0305c12b460483e94e89475a65446b872fdb8f6c00"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t1.10d",
+      "bytes": 31360,
+      "sha256": "dabeec968b30279c453c07d991468eefe87258ac68bbe13aec1bfee8ca9032ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t2-t3-disc-annulus.10d",
+      "bytes": 23232,
+      "sha256": "908b51f2ffca66694b3325b7b1e1fd5c3566e7a216b03895d8ef8b3ecd23044e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t2-t3-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "911b2101b04d39c324716ecb57217033a901e8075c80cc7f2517b35a251e1211"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t2.10d",
+      "bytes": 30528,
+      "sha256": "f64c3c5e774c248b70a84106bd72999a0e22e7c5cc5ce03a903b895f03c8efe0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t3-t4-disc-annulus.10d",
+      "bytes": 25088,
+      "sha256": "7efb1e486ca952572f8a8bb48732f9c014f9da7f9004f8b24abcf326e849f190"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t3-t4-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "66bee65375ae45081a9d3c6846149c38f5626118227f6a9013c6850f5a40a0bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t3.10d",
+      "bytes": 30784,
+      "sha256": "d867dbb593719d81253ee15e6e5795471c1e719cce878d9b55bf3bd213ef9858"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t4-t5-disc-annulus.10d",
+      "bytes": 25408,
+      "sha256": "cac25329f49352d7393725fb26e402a68b87303fccfbda7d873abbd1a211ff24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t4-t5-nucleus-pulposus.10d",
+      "bytes": 13184,
+      "sha256": "de945cd33d3e0adef5e151d90b40b405ba63ec5274d64dbdd85ae8afce695ae6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t4.10d",
+      "bytes": 31360,
+      "sha256": "fff5a52ed9229b025c6fef490449bb340e063402f69beddc612676e38a2681c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-a\\whole\\raw\\export\\constituents\\t5.10d",
+      "bytes": 31872,
+      "sha256": "8fa31a635e77880b8dbaa66560342acf5581b26529c6c08b3d8dabff36260430"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\element.q42",
+      "bytes": 17183,
+      "sha256": "890e0c27938af38997da42c23ea1f501a5917cd7cb6ae690d260f157a68d5dcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.q42",
+      "bytes": 17183,
+      "sha256": "0ec9d1091e1b0d217b6ccb05fd47d2128ea96db2043a0f0852b594e21c967193"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\diagnostics\\midsagittal-c6-t5-transition-column.json",
+      "bytes": 1418,
+      "sha256": "6be162f8600a0b54a8d5a1ce89fc8d4a699a021e880faa4c2595144820ca3cf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\descriptors-final\\export\\midsagittal-c6-t5-transition-column.json",
+      "bytes": 1418,
+      "sha256": "6be162f8600a0b54a8d5a1ce89fc8d4a699a021e880faa4c2595144820ca3cf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\descriptors\\export\\midsagittal-c6-t5-transition-column.json",
+      "bytes": 1418,
+      "sha256": "6be162f8600a0b54a8d5a1ce89fc8d4a699a021e880faa4c2595144820ca3cf7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\canonical\\strict\\export\\diagnostics\\coronal-c6-t5-pedicles-and-thoracic-inlet.json",
+      "bytes": 1075,
+      "sha256": "34071018744a1c26f60df0316ac1772e7d94e11e82a4fdabc14e6e1751ce200f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\descriptors-final\\export\\coronal-c6-t5-pedicles-and-thoracic-inlet.json",
+      "bytes": 1075,
+      "sha256": "34071018744a1c26f60df0316ac1772e7d94e11e82a4fdabc14e6e1751ce200f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3\\attempt-e\\descriptors\\export\\coronal-c6-t5-pedicles-and-thoracic-inlet.json",
+      "bytes": 1075,
+      "sha256": "34071018744a1c26f60df0316ac1772e7d94e11e82a4fdabc14e6e1751ce200f"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

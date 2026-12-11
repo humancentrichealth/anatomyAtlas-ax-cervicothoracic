@@ -1,0 +1,2752 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "wave": 82,
+  "job": "AX-CERVICOTHORACIC",
+  "producer": "w82-p1-ax-cervicothoracic-c6-t5",
+  "assetId": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3",
+  "scope": "Native female-reference C6\u2013T5 chart with seven vertebral bodies and open arches, six annulus\u2013nucleus discs, twelve hollow facet capsules, nuchal-to-supraspinous ligament relief, paired first ribs and suprapleural membranes, and both C8 and T1 nerve exits in distinct interspaces.",
+  "openScope": "C6\u2013T5 vertebral canal remains continuous and externally open at specimen ends and interlevel exits. The exact cardinal whole-column views retain neutral pick semantics. The T1 oblique companion qualifies a transverse osseous canal pick. The C7\u2013T1 nucleus and bilateral C8 nerve targets qualify only the additional footprint exposed by same-frame tissue removal. Each C8 nerve travels through C7\u2013T1 and each T1 nerve travels through T1\u2013T2. The C8 field clips a preserved native epineurial wall interval with open trims and represents the occupied neural interface at the true lateral exit. The dry bony and periarticular exit is open to surrounding space. Bilateral C8 egress is verified on mesh-clear signed links. The primary 56 grid is for whole geometry and guarded canal continuity, with limited sampling of fine tissue margins. Suprapleural membranes form regional inlet surfaces near C7 processes and the first-rib inner margins. Articular and fascial appositions use teaching clearances; contact mechanics, living nerve loading, exact capsular histology and individual morphology remain open. Clinical, privacy and external validation holds remain.",
+  "candidateRun": "canonical",
+  "packageRoot": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3",
+  "candidateMember": "outputs/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.10d",
+  "selection": {
+    "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/selection.json",
+    "sha256": "f368359bf192feb92addf611d43f183e2eadf81411a7902e0fd082e65fe868c1",
+    "bytes": 7809
+  },
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.hmc",
+    "sha256": "f78faa79bb27246b55300178958ee183382cc3ca29270d1e42e38685ae6a00f3",
+    "bytes": 15994543
+  },
+  "nativeLeaf": {
+    "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.10d",
+    "sha256": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2",
+    "bytes": 791168
+  },
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/strict/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.hmc",
+    "sha256": "f78faa79bb27246b55300178958ee183382cc3ca29270d1e42e38685ae6a00f3",
+    "bytes": 15994543
+  },
+  "reopenMatch": true,
+  "sections": {
+    "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "midsagittal-c6-t5-transition-column": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/midsagittal-c6-t5-transition-column.json",
+        "sha256": "6be162f8600a0b54a8d5a1ce89fc8d4a699a021e880faa4c2595144820ca3cf7",
+        "bytes": 1418
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/whole/field/export/section-source.10d",
+        "sha256": "719262d392332483e09c7326add6c0c9896bca96fc66319471602fdc92c876fe",
+        "bytes": 735104
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/whole/field/export/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.sdfb",
+        "sha256": "670d83076636b59d4a40fa7207302fc6a3ae7811f6570ece2a5ffd424b20ad08",
+        "bytes": 250048
+      },
+      "planeAbcd": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rawNativeLumenTriangles": 6,
+      "rawNativeTissueTriangles": 7426,
+      "physicalContours": [
+        {
+          "areaMm2": 361.02648205815,
+          "centroidM": [
+            -0.0,
+            -0.02839370967472847,
+            -0.043748887475655654
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 330.41023492885,
+          "centroidM": [
+            -0.0,
+            -0.10470542694113237,
+            -0.03274471017358596
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 399.57640016075004,
+          "centroidM": [
+            -0.0,
+            -0.1029498865657632,
+            0.010385449079574097
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 114.56449866455,
+          "centroidM": [
+            -0.0,
+            -0.08949379590708592,
+            0.01234764604503911
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 39.6606248223,
+          "centroidM": [
+            -0.0,
+            -0.08949283731010219,
+            0.011360438472130027
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 37.84217174695,
+          "centroidM": [
+            -0.0,
+            -0.08949280062011011,
+            0.011357732233828398
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 316.7196137528,
+          "centroidM": [
+            -0.0,
+            -0.07754805491568595,
+            -0.03034753668100069
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 381.49333931205,
+          "centroidM": [
+            -0.0,
+            -0.07595025811768766,
+            0.01196476360390591
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 107.19172274235001,
+          "centroidM": [
+            -0.0,
+            -0.06299339797707965,
+            0.014237318842967028
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 37.10690403495,
+          "centroidM": [
+            -0.0,
+            -0.06299268800215914,
+            0.01325503441080386
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 35.3398718114,
+          "centroidM": [
+            -0.0,
+            -0.06299261696985375,
+            0.013251768937036973
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 371.13542633000003,
+          "centroidM": [
+            -0.0,
+            -0.049949828527168796,
+            0.013793813905671077
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 303.35174014325,
+          "centroidM": [
+            -0.0,
+            -0.05139462533182581,
+            -0.027953234192494045
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 100.00966998815001,
+          "centroidM": [
+            -0.0,
+            -0.03749269237263687,
+            0.01612645770715743
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 34.623124006750004,
+          "centroidM": [
+            -0.0,
+            -0.03749288695226487,
+            0.015147953944261543
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 32.9107223118,
+          "centroidM": [
+            -0.0,
+            -0.03749276190055979,
+            0.015145135991676576
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 356.155390513,
+          "centroidM": [
+            -0.0,
+            -0.024949987742837625,
+            0.01547302194999028
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 281.97683866570003,
+          "centroidM": [
+            -0.0,
+            -0.026201431676857224,
+            -0.02515467192052022
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 93.082526973,
+          "centroidM": [
+            -0.0,
+            -0.012492568234381198,
+            0.018015591761662623
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 32.2295638502,
+          "centroidM": [
+            -0.0,
+            -0.012492842513843328,
+            0.01704250290751023
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 30.56349730435,
+          "centroidM": [
+            -0.0,
+            -0.01249279643088776,
+            0.017039462104157292
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 342.7082343948,
+          "centroidM": [
+            -0.0,
+            5.0021949169297766e-05,
+            0.017201364215608785
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 269.2820633762,
+          "centroidM": [
+            -0.0,
+            -0.0010549605828221768,
+            -0.022774465452614585
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 86.3836559229,
+          "centroidM": [
+            -0.0,
+            0.013007101436144216,
+            0.01990485663452576
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 29.90240293555,
+          "centroidM": [
+            -0.0,
+            0.013007164789995635,
+            0.018935891917826728
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 28.295849521,
+          "centroidM": [
+            -0.0,
+            0.013007473179396307,
+            0.01893316596026585
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 324.65746482295003,
+          "centroidM": [
+            -0.0,
+            0.026050560749612987,
+            0.018779973802349584
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 272.53804261625,
+          "centroidM": [
+            -0.0,
+            0.02556033002505655,
+            -0.02121289051614278
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 79.88969470095,
+          "centroidM": [
+            -0.0,
+            0.03750730575061981,
+            0.021294817169667763
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 27.66156625365,
+          "centroidM": [
+            -0.0,
+            0.03750673551532857,
+            0.020330488085230778
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 26.1038435649,
+          "centroidM": [
+            -0.0,
+            0.0375067068587695,
+            0.02032678416005135
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 306.52194504290003,
+          "centroidM": [
+            -0.0,
+            0.04905007947213636,
+            0.019359207521178107
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 208.97971045120002,
+          "centroidM": [
+            -0.0,
+            0.04864892537272214,
+            -0.01745942078241391
+          ],
+          "nestingDepth": 0
+        }
+      ],
+      "member": "outputs/diagnostics/midsagittal-c6-t5-transition-column.json"
+    },
+    "coronal-c6-t5-pedicles-and-thoracic-inlet": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/coronal-c6-t5-pedicles-and-thoracic-inlet.json",
+        "sha256": "34071018744a1c26f60df0316ac1772e7d94e11e82a4fdabc14e6e1751ce200f",
+        "bytes": 1075
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/whole/field/export/section-source.10d",
+        "sha256": "719262d392332483e09c7326add6c0c9896bca96fc66319471602fdc92c876fe",
+        "bytes": 735104
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/whole/field/export/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.sdfb",
+        "sha256": "670d83076636b59d4a40fa7207302fc6a3ae7811f6570ece2a5ffd424b20ad08",
+        "bytes": 250048
+      },
+      "planeAbcd": [
+        0.0,
+        0.0,
+        1.0,
+        0.003
+      ],
+      "rawNativeLumenTriangles": 0,
+      "rawNativeTissueTriangles": 2370,
+      "physicalContours": [
+        {
+          "areaMm2": 82.90415320825001,
+          "centroidM": [
+            -0.06036416332351274,
+            -0.007691684340629105,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 47.9215647371,
+          "centroidM": [
+            -0.03148625570075283,
+            -0.002847464911108308,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 3.1811053587,
+          "centroidM": [
+            -0.027672340810667363,
+            0.021495935717979107,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 134.21749677285,
+          "centroidM": [
+            -0.015627374862050892,
+            0.048994226033770835,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 112.32064755125,
+          "centroidM": [
+            -0.015097304171647419,
+            0.025999334041677563,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 185.83709247125,
+          "centroidM": [
+            -0.011998933516895597,
+            -0.10297736541439252,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 123.94080307375,
+          "centroidM": [
+            -0.013361830215825408,
+            -0.07598506869394166,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 79.20370421475,
+          "centroidM": [
+            -0.014216047873902815,
+            6.636229840092247e-06,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 88.43324833795,
+          "centroidM": [
+            -0.013653790074412376,
+            -0.04999048548779124,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 65.7472411619,
+          "centroidM": [
+            -0.013522215688699627,
+            -0.024997376122937464,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 13.377942091200001,
+          "centroidM": [
+            -0.011235986613062549,
+            -0.012725120057694642,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 10.1210797276,
+          "centroidM": [
+            -0.005597646855346312,
+            0.015097815628906316,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 10.14109836175,
+          "centroidM": [
+            0.005597888565373838,
+            0.015096806489918882,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 185.53262862265,
+          "centroidM": [
+            0.011995268454903306,
+            -0.10296971198818544,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 13.3856859863,
+          "centroidM": [
+            0.011233631745033244,
+            -0.012724907742545944,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 123.8294953613,
+          "centroidM": [
+            0.013355968159123675,
+            -0.07598032454083392,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 134.2066859043,
+          "centroidM": [
+            0.015624994184533027,
+            0.0490080150873646,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 113.19082462930001,
+          "centroidM": [
+            0.015133514392980557,
+            0.02599934179909838,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 88.24943040255,
+          "centroidM": [
+            0.013651183906390196,
+            -0.04998680487815193,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 81.48421255075,
+          "centroidM": [
+            0.014306497371637944,
+            -3.2968915493310164e-07,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 66.1142145459,
+          "centroidM": [
+            0.013537188659727403,
+            -0.02499375597665599,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 48.0231298949,
+          "centroidM": [
+            0.031497270968790146,
+            -0.002849078204852775,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 3.1825249595000003,
+          "centroidM": [
+            0.02767219666925674,
+            0.021495090160126094,
+            -0.003
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 83.48533588755001,
+          "centroidM": [
+            0.06035126759248388,
+            -0.007690675060388005,
+            -0.003
+          ],
+          "nestingDepth": 0
+        }
+      ],
+      "member": "outputs/diagnostics/coronal-c6-t5-pedicles-and-thoracic-inlet.json"
+    },
+    "axial-c7-t1-disc-and-foramina": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/axial-c7-t1-disc-and-foramina.json",
+        "sha256": "6a2a1e27020cf9c0c53c6932dd26e105ab5719c6acaa1b2f9bf1655e0ff67d3b",
+        "bytes": 1077
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/whole/field/export/section-source.10d",
+        "sha256": "719262d392332483e09c7326add6c0c9896bca96fc66319471602fdc92c876fe",
+        "bytes": 735104
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/whole/field/export/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.sdfb",
+        "sha256": "670d83076636b59d4a40fa7207302fc6a3ae7811f6570ece2a5ffd424b20ad08",
+        "bytes": 250048
+      },
+      "planeAbcd": [
+        0.0,
+        1.0,
+        0.0,
+        -0.013
+      ],
+      "rawNativeLumenTriangles": 0,
+      "rawNativeTissueTriangles": 814,
+      "physicalContours": [
+        {
+          "areaMm2": 72.59941101620001,
+          "centroidM": [
+            -0.04439740264130444,
+            0.013,
+            0.0192089856766943
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 30.795057962650002,
+          "centroidM": [
+            -0.017969774490383852,
+            0.013,
+            -0.014900667556870362
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 10.3315255469,
+          "centroidM": [
+            -0.017987270948835125,
+            0.013,
+            -0.014991414449979477
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 9.9198401839,
+          "centroidM": [
+            -0.015943137674867946,
+            0.013,
+            0.0018093524532219376
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 26.5874110942,
+          "centroidM": [
+            -0.012700729553712766,
+            0.013,
+            0.00018875385710219477
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 427.9831792305,
+          "centroidM": [
+            -8.570677755432086e-08,
+            0.013,
+            0.01988441159108689
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 150.75718772875,
+          "centroidM": [
+            4.513187114083312e-09,
+            0.013,
+            0.018936735828324506
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 147.5739502241,
+          "centroidM": [
+            -2.73714725036823e-07,
+            0.013,
+            0.01893342670578096
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 11.35295501325,
+          "centroidM": [
+            -1.9723832623018345e-07,
+            0.013,
+            -0.04053015876277584
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 26.60439550105,
+          "centroidM": [
+            0.01270067341972562,
+            0.013,
+            0.0001891853390447813
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 9.934952185850001,
+          "centroidM": [
+            0.015945561719097744,
+            0.013,
+            0.0018044916590981795
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 30.886634190200002,
+          "centroidM": [
+            0.017967066961692597,
+            0.013,
+            -0.014881782282142084
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 10.33295554445,
+          "centroidM": [
+            0.017987762739368182,
+            0.013,
+            -0.014990382663019336
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 72.60207137705001,
+          "centroidM": [
+            0.04439603014621168,
+            0.013,
+            0.019181180902739684
+          ],
+          "nestingDepth": 0
+        }
+      ],
+      "member": "outputs/diagnostics/axial-c7-t1-disc-and-foramina.json"
+    },
+    "oblique-left-c8-open-foraminal-control": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/oblique-left-c8-open-foraminal-control.json",
+        "sha256": "bc53b8b51ef44e05986bc87b33396c5f5fcc6c0444d755f7090788ef11588190",
+        "bytes": 1141
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/exit-neutral/field/export/section-source.10d",
+        "sha256": "863561152857ea54023323a57baa54f50fd2d2cb304043bfdb77fbdb5fd974db",
+        "bytes": 313856
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/exit-neutral/field/export/exit-neutral.sdfb",
+        "sha256": "5daa5ed4fee8b5e469c11c178d45764e74a541fed1bb05d029a021d6993f120a",
+        "bytes": 195904
+      },
+      "planeAbcd": [
+        0.8610501564649417,
+        -0.2544011825919146,
+        0.44030973910139065,
+        -0.011753334635746453
+      ],
+      "rawNativeLumenTriangles": 0,
+      "rawNativeTissueTriangles": 6206,
+      "physicalContours": [
+        {
+          "areaMm2": 642.4871244080942,
+          "centroidM": [
+            0.008627017858293612,
+            -2.852842996742898e-05,
+            0.009806237539800196
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 18.11726863124397,
+          "centroidM": [
+            0.016098324744038904,
+            0.01157216323083441,
+            0.0018983037005838028
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 11.583248489376576,
+          "centroidM": [
+            0.016098303127960106,
+            0.011572423551403827,
+            0.0018984963794668871
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 88.55374107443711,
+          "centroidM": [
+            0.006946617128502705,
+            0.013012356568436554,
+            0.020627088077135827
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 10.714272436434573,
+          "centroidM": [
+            0.016098395056549843,
+            0.011572563829437195,
+            0.0018983976575329086
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 14.897043607380457,
+          "centroidM": [
+            0.007226602808877418,
+            0.012996722276563536,
+            0.020070527377987535
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 13.770227411697546,
+          "centroidM": [
+            0.007234548765115402,
+            0.013002758576172354,
+            0.020058476258896125
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 205.8951110755862,
+          "centroidM": [
+            0.011261475353226134,
+            0.023391613122292532,
+            0.018186046891015686
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 2.3727603792418397,
+          "centroidM": [
+            0.023625057959933474,
+            0.02294248523709626,
+            -0.006251121873547626
+          ],
+          "nestingDepth": 0
+        }
+      ],
+      "member": "outputs/diagnostics/oblique-left-c8-open-foraminal-control.json",
+      "anatomicalForamenTruePickCount": 0
+    },
+    "oblique-right-c8-open-foraminal-control": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/oblique-right-c8-open-foraminal-control.json",
+        "sha256": "418df9ba7549a51c056dc3f08f9e7d4bca3801e0a66b48f006e025976fb388f8",
+        "bytes": 1487
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/exit-neutral/field/export/section-source.10d",
+        "sha256": "863561152857ea54023323a57baa54f50fd2d2cb304043bfdb77fbdb5fd974db",
+        "bytes": 313856
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/exit-neutral/field/export/exit-neutral.sdfb",
+        "sha256": "5daa5ed4fee8b5e469c11c178d45764e74a541fed1bb05d029a021d6993f120a",
+        "bytes": 195904
+      },
+      "planeAbcd": [
+        -0.8610501564649417,
+        -0.2544011825919146,
+        0.44030973910139065,
+        -0.011753334635746453
+      ],
+      "rawNativeLumenTriangles": 20,
+      "rawNativeTissueTriangles": 4954,
+      "physicalContours": [
+        {
+          "areaMm2": 641.7192104349818,
+          "centroidM": [
+            -0.00861151807731307,
+            -3.504176381787924e-05,
+            0.009832784963048555
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 18.10997462339455,
+          "centroidM": [
+            -0.016098243920251394,
+            0.011572110527967623,
+            0.0018984313054452291
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 11.588322435263699,
+          "centroidM": [
+            -0.01609830846108034,
+            0.011572434259313731,
+            0.001898492137046381
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 88.5809129013909,
+          "centroidM": [
+            -0.006946460394201602,
+            0.013011763513791606,
+            0.020627051925974235
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 10.709273832383827,
+          "centroidM": [
+            -0.016098290759816912,
+            0.011572491579809942,
+            0.0018985598713593362
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 14.892325835576456,
+          "centroidM": [
+            -0.007226742441216527,
+            0.012996609641548933,
+            0.020070189241182614
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 13.763507277502628,
+          "centroidM": [
+            -0.007234408222399516,
+            0.013002773583659992,
+            0.020058759768977828
+          ],
+          "nestingDepth": 2
+        },
+        {
+          "areaMm2": 205.85982435474665,
+          "centroidM": [
+            -0.011257418052152461,
+            0.023393514109853478,
+            0.018195079517039418
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 0.12695167932932222,
+          "centroidM": [
+            -0.024003481601277844,
+            0.022985583391278635,
+            -0.006966249171982348
+          ],
+          "nestingDepth": 0
+        }
+      ],
+      "member": "outputs/diagnostics/oblique-right-c8-open-foraminal-control.json",
+      "anatomicalForamenTruePickCount": 0,
+      "rejectedCompartment": "All 20 neutral raw sampled triangles localize inside the anterior C7\u2013T1 annular section neighbourhood around (\u22125.97,+13.54,+22.83) mm. The C8 ganglion center is near (\u221216.10,+11.57,+1.90) mm."
+    },
+    "oblique-t1-vertebral-canal-registered-companion": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/oblique-t1-vertebral-canal-registered-companion.json",
+        "sha256": "283eeea1bb3130edddf611acf61d202c06ddd6eadcb0113bf34a7f4eba45db4e",
+        "bytes": 1507
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/canal/field/export/section-source.10d",
+        "sha256": "5eaac3fa060eb811422ca9058f4d2150d8d0495854dae792513ac405866bac3b",
+        "bytes": 223872
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/canal/field/export/canal.sdfb",
+        "sha256": "6415019fafeda63fa8389e2cb35cbda8567b1af85f16adae95dac4cbe175c629",
+        "bytes": 191296
+      },
+      "planeAbcd": [
+        0.10076877522384467,
+        0.9875339971936776,
+        0.12092253026861359,
+        0.0002418450605372272
+      ],
+      "rawNativeLumenTriangles": 2154,
+      "rawNativeTissueTriangles": 8184,
+      "physicalContours": [
+        {
+          "areaMm2": 1463.1411674073963,
+          "centroidM": [
+            6.564503250227486e-05,
+            -0.0005013710578707416,
+            0.0020398261121924947
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 306.31751835210304,
+          "centroidM": [
+            -1.794291615438041e-09,
+            -1.0346843347844129e-05,
+            -0.0019154992840829269
+          ],
+          "nestingDepth": 1
+        }
+      ],
+      "member": "outputs/sections/oblique-t1-vertebral-canal-registered-companion.json",
+      "independentTissueCount": 8184,
+      "tissueTriangles": 8131,
+      "targetIri": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-c6-t5-vertebral-canal-lumen",
+      "sourceSha256": "5eaac3fa060eb811422ca9058f4d2150d8d0495854dae792513ac405866bac3b",
+      "registeredInnerBoundaryCapTriangles": 2154,
+      "mode": "true-lumen",
+      "genuineLumenTriangles": 2154,
+      "wholePhysicalReference": [
+        {
+          "areaMm2": 1463.1411674073963,
+          "centroidM": [
+            6.564503250227486e-05,
+            -0.0005013710578707416,
+            0.0020398261121924947
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 306.31751835210304,
+          "centroidM": [
+            -1.794291615438041e-09,
+            -1.0346843347844129e-05,
+            -0.0019154992840829269
+          ],
+          "nestingDepth": 1
+        }
+      ],
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 0,
+      "boundaryComparison": "Only centroids inside the one matching native T1 inner vertebral aperture are measured."
+    },
+    "axial-c7-t1-intact-nucleus-tissue": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/axial-c7-t1-intact-nucleus-tissue.json",
+        "sha256": "c7bf925967943c32260c6367029dc05462419fc341447aca7ca6d6d066403ac6",
+        "bytes": 1422
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/intact/field/export/section-source.10d",
+        "sha256": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097",
+        "bytes": 274176
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/intact/field/export/intact.sdfb",
+        "sha256": "d498b142780645673ec61651618ab243bff3a0c90b9bf648cf2e7b2eba1a1679",
+        "bytes": 239680
+      },
+      "planeAbcd": [
+        0.0,
+        1.0,
+        0.0,
+        -0.013
+      ],
+      "rawNativeLumenTriangles": 40,
+      "rawNativeTissueTriangles": 9128,
+      "physicalContours": [
+        {
+          "areaMm2": 427.9883906044,
+          "centroidM": [
+            1.1073118223923257e-08,
+            0.013,
+            0.019884406350705253
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 150.7555392268,
+          "centroidM": [
+            -1.7971417944146534e-09,
+            0.013,
+            0.01893665335621486
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 147.576236421,
+          "centroidM": [
+            1.9102287623859737e-08,
+            0.013,
+            0.018933382823459157
+          ],
+          "nestingDepth": 2
+        }
+      ],
+      "member": "outputs/diagnostics/axial-c7-t1-intact-nucleus-tissue.json"
+    },
+    "axial-c7-t1-nucleus-removal-interface": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/axial-c7-t1-nucleus-removal-interface.json",
+        "sha256": "9191bd04a254605fc7c53a0fd9c6fa2e2b877ba1e4c7f321b98bc35888a14905",
+        "bytes": 1447
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/nucleus/field/export/section-source.10d",
+        "sha256": "ca0956f6f16a0a3ade4826035cb03521b83d5748622778e56976dbcd078aa586",
+        "bytes": 264128
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/nucleus/field/export/nucleus.sdfb",
+        "sha256": "3575ca40fc54d4954464d73b04e526568b0bba6ebc58c52c0ed85ff3bc1e5f73",
+        "bytes": 239680
+      },
+      "planeAbcd": [
+        0.0,
+        1.0,
+        0.0,
+        -0.013
+      ],
+      "rawNativeLumenTriangles": 3298,
+      "rawNativeTissueTriangles": 6290,
+      "physicalContours": [
+        {
+          "areaMm2": 427.9883906044,
+          "centroidM": [
+            1.1073118223923257e-08,
+            0.013,
+            0.019884406350705253
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 150.7555392268,
+          "centroidM": [
+            -1.7971417944146534e-09,
+            0.013,
+            0.01893665335621486
+          ],
+          "nestingDepth": 1
+        }
+      ],
+      "member": "outputs/sections/axial-c7-t1-nucleus-removal-interface.json",
+      "independentTissueCount": 6290,
+      "tissueTriangles": 6267,
+      "targetIri": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-c7-t1-nucleus-pulposus-chamber",
+      "sourceSha256": "ca0956f6f16a0a3ade4826035cb03521b83d5748622778e56976dbcd078aa586",
+      "registeredInnerBoundaryCapTriangles": 3298,
+      "mode": "tissue-occupied-dissection-interface",
+      "genuineLumenTriangles": 3125,
+      "trueRemovedOccupantCentroidCount": 3125,
+      "intactTissueSection": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/axial-c7-t1-intact-nucleus-tissue.json",
+        "sha256": "c7bf925967943c32260c6367029dc05462419fc341447aca7ca6d6d066403ac6",
+        "bytes": 1422
+      },
+      "intactTissueMember": "outputs/diagnostics/axial-c7-t1-intact-nucleus-tissue.json",
+      "intactTissueSourceSha256": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097",
+      "intactTissueSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/intact/field/export/section-source.10d",
+        "sha256": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097",
+        "bytes": 274176
+      },
+      "qualifiedIntactTissueTriangles": 3012,
+      "originalOccupant": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/whole/raw/export/constituents/c7-t1-nucleus-pulposus.10d",
+        "sha256": "044ee950a2b13e5053a3f84d2712c0a1f3d3d25fbae24a6a4d44ceaa7a5adf5f",
+        "bytes": 13184
+      },
+      "qualifiedOriginalOccupantAreaMm2": 147.57680173605002,
+      "originalOccupancyAreaFraction": 0.9789146222616216,
+      "radialDepth": {
+        "dMin": 0.0,
+        "dMax": 0.9894011432485924,
+        "criterion": "Area-equivalent normalized intrinsic cross-sectional radial extent; full original native occupant centroid inclusion is the scoring mask."
+      },
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 173,
+      "boundaryComparison": "Only the exact positive cap triangle centroids inside the original native tissue footprint are counted. Raster fringes and pre-existing clearance inside the retained wall are excluded. The true native tissue wall is counted independently.",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-osseous-and-soft-tissue"
+    },
+    "oblique-left-c8-intact-ganglion-tissue": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/oblique-left-c8-intact-ganglion-tissue.json",
+        "sha256": "be385c92ef20f142694983c46498dd9c2cae74885472a81cd19d10ca59065b9e",
+        "bytes": 1481
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/left-c8-intact/field/export/section-source.10d",
+        "sha256": "07fe7ffe43f47172763b558a1c45dcc135463b7076be16bbb24db20166d52b95",
+        "bytes": 129856
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/left-c8-intact/field/export/left-c8-intact.sdfb",
+        "sha256": "68844a77bc91cd55f570b7af0d8a649abb9b23873bc8f31dce0898f86411ecee",
+        "bytes": 116416
+      },
+      "planeAbcd": [
+        0.8610501564649417,
+        -0.2544011825919146,
+        0.44030973910139065,
+        -0.011753334635746453
+      ],
+      "rawNativeLumenTriangles": 72,
+      "rawNativeTissueTriangles": 1926,
+      "physicalContours": [
+        {
+          "areaMm2": 18.11756281120329,
+          "centroidM": [
+            0.016098321432353204,
+            0.011572159387862631,
+            0.0018983079563854746
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 11.58379326536492,
+          "centroidM": [
+            0.016098284209776745,
+            0.011572399298605051,
+            0.0018985193622972807
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 10.714461815936772,
+          "centroidM": [
+            0.016098368833648947,
+            0.011572569962878625,
+            0.0018984524816385911
+          ],
+          "nestingDepth": 2
+        }
+      ],
+      "member": "outputs/diagnostics/oblique-left-c8-intact-ganglion-tissue.json"
+    },
+    "oblique-left-c8-foraminal-dissection-interface": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/oblique-left-c8-foraminal-dissection-interface.json",
+        "sha256": "75461568203be87a65bcf7b1b528b6bd39b8e6eba3a3a74a4fc7d8c18c7c9790",
+        "bytes": 1510
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/left-c8-dissection/field/export/section-source.10d",
+        "sha256": "99ace12916051975ef31f99d0a42f2c38e8696d19fcf0951c8f735b313667dbc",
+        "bytes": 126784
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/left-c8-dissection/field/export/left-c8-dissection.sdfb",
+        "sha256": "a90df4dd44be025673d7fe521bae41f871b9045af308212cf736678816e788f6",
+        "bytes": 116416
+      },
+      "planeAbcd": [
+        0.8610501564649417,
+        -0.2544011825919146,
+        0.44030973910139065,
+        -0.011753334635746453
+      ],
+      "rawNativeLumenTriangles": 1244,
+      "rawNativeTissueTriangles": 946,
+      "physicalContours": [
+        {
+          "areaMm2": 18.11756281120329,
+          "centroidM": [
+            0.016098321432353204,
+            0.011572159387862631,
+            0.0018983079563854746
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 11.58379326536492,
+          "centroidM": [
+            0.016098284209776745,
+            0.011572399298605051,
+            0.0018985193622972807
+          ],
+          "nestingDepth": 1
+        }
+      ],
+      "member": "outputs/sections/oblique-left-c8-foraminal-dissection-interface.json",
+      "independentTissueCount": 946,
+      "tissueTriangles": 936,
+      "targetIri": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-c8-t1-intervertebral-foraminal-exit",
+      "sourceSha256": "99ace12916051975ef31f99d0a42f2c38e8696d19fcf0951c8f735b313667dbc",
+      "registeredInnerBoundaryCapTriangles": 1198,
+      "mode": "tissue-occupied-dissection-interface",
+      "genuineLumenTriangles": 1024,
+      "trueRemovedOccupantCentroidCount": 1024,
+      "intactTissueSection": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/oblique-left-c8-intact-ganglion-tissue.json",
+        "sha256": "be385c92ef20f142694983c46498dd9c2cae74885472a81cd19d10ca59065b9e",
+        "bytes": 1481
+      },
+      "intactTissueMember": "outputs/diagnostics/oblique-left-c8-intact-ganglion-tissue.json",
+      "intactTissueSourceSha256": "07fe7ffe43f47172763b558a1c45dcc135463b7076be16bbb24db20166d52b95",
+      "intactTissueSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/left-c8-intact/field/export/section-source.10d",
+        "sha256": "07fe7ffe43f47172763b558a1c45dcc135463b7076be16bbb24db20166d52b95",
+        "bytes": 129856
+      },
+      "qualifiedIntactTissueTriangles": 1017,
+      "originalOccupant": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/whole/raw/export/constituents/left-c8-spinal-nerve-and-ganglion.10d",
+        "sha256": "6c302cd45aaaa2c82612974a92d3f4a4072af052dedf88ccbfc69987e39944da",
+        "bytes": 9280
+      },
+      "qualifiedOriginalOccupantAreaMm2": 10.714499182981836,
+      "originalOccupancyAreaFraction": 0.9249560085829366,
+      "radialDepth": {
+        "dMin": 0.0,
+        "dMax": 0.9617463327629259,
+        "criterion": "Area-equivalent normalized intrinsic cross-sectional radial extent; full original native occupant centroid inclusion is the scoring mask."
+      },
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 220,
+      "boundaryComparison": "Only the exact positive cap triangle centroids inside the original native tissue footprint are counted. Raster fringes and pre-existing clearance inside the retained wall are excluded. The true native tissue wall is counted independently.",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-osseous-and-soft-tissue"
+    },
+    "oblique-right-c8-intact-ganglion-tissue": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/oblique-right-c8-intact-ganglion-tissue.json",
+        "sha256": "578b27475cbf23182da1315d9e454113836e2eb90c8d749827c0ba7f96a67d6e",
+        "bytes": 1482
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/right-c8-intact/field/export/section-source.10d",
+        "sha256": "a1e767abea14fd380f3407f819c49cd530d3270a2a62923333cd626b321fb4be",
+        "bytes": 129920
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/right-c8-intact/field/export/right-c8-intact.sdfb",
+        "sha256": "1d49a0d6506bebde286167e18555510642a22bff0a64d24e163989a0184b9a9f",
+        "bytes": 116416
+      },
+      "planeAbcd": [
+        -0.8610501564649417,
+        -0.2544011825919146,
+        0.44030973910139065,
+        -0.011753334635746453
+      ],
+      "rawNativeLumenTriangles": 66,
+      "rawNativeTissueTriangles": 1606,
+      "physicalContours": [
+        {
+          "areaMm2": 18.109838733401244,
+          "centroidM": [
+            -0.016098228473323293,
+            0.011572083101684444,
+            0.0018984456664743509
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 11.588841341795035,
+          "centroidM": [
+            -0.016098366974540704,
+            0.01157246081795519,
+            0.0018983930557167294
+          ],
+          "nestingDepth": 1
+        },
+        {
+          "areaMm2": 10.709893212795057,
+          "centroidM": [
+            -0.016098285658828145,
+            0.011572509430983018,
+            0.0018985801606373673
+          ],
+          "nestingDepth": 2
+        }
+      ],
+      "member": "outputs/diagnostics/oblique-right-c8-intact-ganglion-tissue.json"
+    },
+    "oblique-right-c8-foraminal-dissection-interface": {
+      "section": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/oblique-right-c8-foraminal-dissection-interface.json",
+        "sha256": "e21d5f57e0715d51bb089cfb4ffec0fc14caee1642f9203c8e036549e0d238fb",
+        "bytes": 1511
+      },
+      "sectionSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/right-c8-dissection/field/export/section-source.10d",
+        "sha256": "edd85fe90033cc2474e2e15437cb6c63acc93d9fbf17be4d199f5fd88c9b1ca7",
+        "bytes": 126848
+      },
+      "signedField": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/right-c8-dissection/field/export/right-c8-dissection.sdfb",
+        "sha256": "e3d0c052efd55ca0af900a5bcbbe499df79b0cbb3dfb20880881ee916e67c87d",
+        "bytes": 116416
+      },
+      "planeAbcd": [
+        -0.8610501564649417,
+        -0.2544011825919146,
+        0.44030973910139065,
+        -0.011753334635746453
+      ],
+      "rawNativeLumenTriangles": 1030,
+      "rawNativeTissueTriangles": 810,
+      "physicalContours": [
+        {
+          "areaMm2": 18.109838733401244,
+          "centroidM": [
+            -0.016098228473323293,
+            0.011572083101684444,
+            0.0018984456664743509
+          ],
+          "nestingDepth": 0
+        },
+        {
+          "areaMm2": 11.588841341795035,
+          "centroidM": [
+            -0.016098366974540704,
+            0.01157246081795519,
+            0.0018983930557167294
+          ],
+          "nestingDepth": 1
+        }
+      ],
+      "member": "outputs/sections/oblique-right-c8-foraminal-dissection-interface.json",
+      "independentTissueCount": 810,
+      "tissueTriangles": 800,
+      "targetIri": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-c8-t1-intervertebral-foraminal-exit",
+      "sourceSha256": "edd85fe90033cc2474e2e15437cb6c63acc93d9fbf17be4d199f5fd88c9b1ca7",
+      "registeredInnerBoundaryCapTriangles": 1007,
+      "mode": "tissue-occupied-dissection-interface",
+      "genuineLumenTriangles": 857,
+      "trueRemovedOccupantCentroidCount": 857,
+      "intactTissueSection": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/descriptors-final/export/oblique-right-c8-intact-ganglion-tissue.json",
+        "sha256": "578b27475cbf23182da1315d9e454113836e2eb90c8d749827c0ba7f96a67d6e",
+        "bytes": 1482
+      },
+      "intactTissueMember": "outputs/diagnostics/oblique-right-c8-intact-ganglion-tissue.json",
+      "intactTissueSourceSha256": "a1e767abea14fd380f3407f819c49cd530d3270a2a62923333cd626b321fb4be",
+      "intactTissueSource": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/right-c8-intact/field/export/section-source.10d",
+        "sha256": "a1e767abea14fd380f3407f819c49cd530d3270a2a62923333cd626b321fb4be",
+        "bytes": 129920
+      },
+      "qualifiedIntactTissueTriangles": 838,
+      "originalOccupant": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/attempt-e/whole/raw/export/constituents/right-c8-spinal-nerve-and-ganglion.10d",
+        "sha256": "7a64146c31f9a36d88111c460a8860c5dcd8297303563b1658b2fddd8b71d811",
+        "bytes": 9280
+      },
+      "qualifiedOriginalOccupantAreaMm2": 10.710056419663953,
+      "originalOccupancyAreaFraction": 0.924169733952457,
+      "radialDepth": {
+        "dMin": 0.0,
+        "dMax": 0.9613374714180536,
+        "criterion": "Area-equivalent normalized intrinsic cross-sectional radial extent; full original native occupant centroid inclusion is the scoring mask."
+      },
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 173,
+      "boundaryComparison": "Only the exact positive cap triangle centroids inside the original native tissue footprint are counted. Raster fringes and pre-existing clearance inside the retained wall are excluded. The true native tissue wall is counted independently.",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-osseous-and-soft-tissue"
+    }
+  },
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-c6-t5-vertebral-canal-lumen": {
+      "member": "outputs/sections/oblique-t1-vertebral-canal-registered-companion.json",
+      "sourceSha256": "5eaac3fa060eb811422ca9058f4d2150d8d0495854dae792513ac405866bac3b",
+      "genuineLumenTriangles": 2154,
+      "rawNativeLumenTriangles": 2154,
+      "tissueTriangles": 8131,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 0,
+      "boundaryComparison": "Only centroids inside the one matching native T1 inner vertebral aperture are measured.",
+      "mode": "enclosed",
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+        "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+        "bytes": 46798
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+          "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+          "bytes": 46798
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/semantic-parity.json",
+          "sha256": "3b6972dec9be13c30ca35cd8aab288c7bca1e7b41a6dca78d883300ec080df2d",
+          "bytes": 2753
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-readback.json",
+          "sha256": "b8254da9f812c94014ce0acc3c73fb20ac46dc2dc8b0955c848c5744e6e6a1aa",
+          "bytes": 15048
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/constituency.json",
+          "sha256": "e0fe3d62e0676aa65cdde5ac804b122b40e2aa75ef4841e95281c47847784246",
+          "bytes": 3009
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/native-verification.json",
+          "sha256": "b4142674b37920ba0a12a5ac1b35482f70e9356c151b881656a73bcc12f91a14",
+          "bytes": 52307
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/preview-source.json",
+          "sha256": "8cca9bbe52a1fd430e622954e56f3734d88739c12667b3ccafee8083f5ae47d8",
+          "bytes": 1871
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/model-validation.json",
+          "sha256": "5e23208fa90f9e41f560155e35f1a43c52973d52515e95183f7ebe9d753e5a68",
+          "bytes": 3932
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/signed-anatomical-route-matrix.json",
+          "sha256": "8a2601bf54f2d4d1921cf9e551832c6d6c10906eecea9d2f75e4e70a63a8bdb1",
+          "bytes": 55636
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/native-rig-motion.json",
+          "sha256": "1198253dce7a3b21ee637585501d2ca873d3adf79f57f2bc14f4db9a304b6407",
+          "bytes": 6413
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/assembled-topology.json",
+          "sha256": "89ab90bda14b7b185aab11c2f0ebcd159e32ad2a47fad16ee8a24e605e4ba58a",
+          "bytes": 5884
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/assembled-crossings.json",
+          "sha256": "07ca747c60b8d2a49a8127a610dbf41df1f5286499ddfaba79143d0000714958",
+          "bytes": 275
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-c7-t1-nucleus-pulposus-chamber": {
+      "member": "outputs/sections/axial-c7-t1-nucleus-removal-interface.json",
+      "sourceSha256": "ca0956f6f16a0a3ade4826035cb03521b83d5748622778e56976dbcd078aa586",
+      "genuineLumenTriangles": 3125,
+      "rawNativeLumenTriangles": 3298,
+      "tissueTriangles": 6267,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 173,
+      "boundaryComparison": "Only the exact positive cap triangle centroids inside the original native tissue footprint are counted. Raster fringes and pre-existing clearance inside the retained wall are excluded. The true native tissue wall is counted independently.",
+      "mode": "occupied-interface",
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+        "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+        "bytes": 46798
+      },
+      "intactPrimarySha256": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2",
+      "intactTissueSection": "outputs/diagnostics/axial-c7-t1-intact-nucleus-tissue.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-osseous-and-soft-tissue",
+      "intactTissueSourceSha256": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/signed-anatomical-route-matrix.json",
+        "sha256": "8a2601bf54f2d4d1921cf9e551832c6d6c10906eecea9d2f75e4e70a63a8bdb1",
+        "bytes": 55636
+      },
+      "qualifiedIntactTissueTriangles": 3012,
+      "trueRemovedOccupantCentroidCount": 3125,
+      "radialDepth": [
+        0.0,
+        0.9894011432485924
+      ],
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+        "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+        "bytes": 46798
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+          "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+          "bytes": 46798
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/semantic-parity.json",
+          "sha256": "3b6972dec9be13c30ca35cd8aab288c7bca1e7b41a6dca78d883300ec080df2d",
+          "bytes": 2753
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-readback.json",
+          "sha256": "b8254da9f812c94014ce0acc3c73fb20ac46dc2dc8b0955c848c5744e6e6a1aa",
+          "bytes": 15048
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/constituency.json",
+          "sha256": "e0fe3d62e0676aa65cdde5ac804b122b40e2aa75ef4841e95281c47847784246",
+          "bytes": 3009
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/native-verification.json",
+          "sha256": "b4142674b37920ba0a12a5ac1b35482f70e9356c151b881656a73bcc12f91a14",
+          "bytes": 52307
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/preview-source.json",
+          "sha256": "8cca9bbe52a1fd430e622954e56f3734d88739c12667b3ccafee8083f5ae47d8",
+          "bytes": 1871
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/model-validation.json",
+          "sha256": "5e23208fa90f9e41f560155e35f1a43c52973d52515e95183f7ebe9d753e5a68",
+          "bytes": 3932
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/signed-anatomical-route-matrix.json",
+          "sha256": "8a2601bf54f2d4d1921cf9e551832c6d6c10906eecea9d2f75e4e70a63a8bdb1",
+          "bytes": 55636
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/native-rig-motion.json",
+          "sha256": "1198253dce7a3b21ee637585501d2ca873d3adf79f57f2bc14f4db9a304b6407",
+          "bytes": 6413
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/assembled-topology.json",
+          "sha256": "89ab90bda14b7b185aab11c2f0ebcd159e32ad2a47fad16ee8a24e605e4ba58a",
+          "bytes": 5884
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/assembled-crossings.json",
+          "sha256": "07ca747c60b8d2a49a8127a610dbf41df1f5286499ddfaba79143d0000714958",
+          "bytes": 275
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-c8-t1-intervertebral-foraminal-exit": {
+      "member": "outputs/sections/oblique-left-c8-foraminal-dissection-interface.json",
+      "sourceSha256": "99ace12916051975ef31f99d0a42f2c38e8696d19fcf0951c8f735b313667dbc",
+      "genuineLumenTriangles": 1024,
+      "rawNativeLumenTriangles": 1244,
+      "tissueTriangles": 936,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 220,
+      "boundaryComparison": "Only the exact positive cap triangle centroids inside the original native tissue footprint are counted. Raster fringes and pre-existing clearance inside the retained wall are excluded. The true native tissue wall is counted independently.",
+      "mode": "occupied-interface",
+      "cutawayReceipt": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+        "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+        "bytes": 46798
+      },
+      "intactPrimarySha256": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2",
+      "intactTissueSection": "outputs/diagnostics/oblique-left-c8-intact-ganglion-tissue.json",
+      "intactTissueIri": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-osseous-and-soft-tissue",
+      "intactTissueSourceSha256": "07fe7ffe43f47172763b558a1c45dcc135463b7076be16bbb24db20166d52b95",
+      "intactRegistrationEvidence": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/signed-anatomical-route-matrix.json",
+        "sha256": "8a2601bf54f2d4d1921cf9e551832c6d6c10906eecea9d2f75e4e70a63a8bdb1",
+        "bytes": 55636
+      },
+      "qualifiedIntactTissueTriangles": 1017,
+      "trueRemovedOccupantCentroidCount": 1024,
+      "radialDepth": [
+        0.0,
+        0.9617463327629259
+      ],
+      "sameCoordinateInterfaceProof": {
+        "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+        "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+        "bytes": 46798
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+          "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+          "bytes": 46798
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/semantic-parity.json",
+          "sha256": "3b6972dec9be13c30ca35cd8aab288c7bca1e7b41a6dca78d883300ec080df2d",
+          "bytes": 2753
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-readback.json",
+          "sha256": "b8254da9f812c94014ce0acc3c73fb20ac46dc2dc8b0955c848c5744e6e6a1aa",
+          "bytes": 15048
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/constituency.json",
+          "sha256": "e0fe3d62e0676aa65cdde5ac804b122b40e2aa75ef4841e95281c47847784246",
+          "bytes": 3009
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/native-verification.json",
+          "sha256": "b4142674b37920ba0a12a5ac1b35482f70e9356c151b881656a73bcc12f91a14",
+          "bytes": 52307
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/preview-source.json",
+          "sha256": "8cca9bbe52a1fd430e622954e56f3734d88739c12667b3ccafee8083f5ae47d8",
+          "bytes": 1871
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/model-validation.json",
+          "sha256": "5e23208fa90f9e41f560155e35f1a43c52973d52515e95183f7ebe9d753e5a68",
+          "bytes": 3932
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/signed-anatomical-route-matrix.json",
+          "sha256": "8a2601bf54f2d4d1921cf9e551832c6d6c10906eecea9d2f75e4e70a63a8bdb1",
+          "bytes": 55636
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/native-rig-motion.json",
+          "sha256": "1198253dce7a3b21ee637585501d2ca873d3adf79f57f2bc14f4db9a304b6407",
+          "bytes": 6413
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/assembled-topology.json",
+          "sha256": "89ab90bda14b7b185aab11c2f0ebcd159e32ad2a47fad16ee8a24e605e4ba58a",
+          "bytes": 5884
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/assembled-crossings.json",
+          "sha256": "07ca747c60b8d2a49a8127a610dbf41df1f5286499ddfaba79143d0000714958",
+          "bytes": 275
+        }
+      ],
+      "counterparts": [
+        {
+          "member": "outputs/sections/oblique-right-c8-foraminal-dissection-interface.json",
+          "sourceSha256": "edd85fe90033cc2474e2e15437cb6c63acc93d9fbf17be4d199f5fd88c9b1ca7",
+          "genuineLumenTriangles": 857,
+          "rawNativeLumenTriangles": 1030,
+          "tissueTriangles": 800,
+          "offTargetComponents": 0,
+          "excludedBoundaryTriangles": 173,
+          "boundaryComparison": "Only the exact positive cap triangle centroids inside the original native tissue footprint are counted. Raster fringes and pre-existing clearance inside the retained wall are excluded. The true native tissue wall is counted independently.",
+          "mode": "occupied-interface",
+          "cutawayReceipt": {
+            "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+            "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+            "bytes": 46798
+          },
+          "intactPrimarySha256": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2",
+          "intactTissueSection": "outputs/diagnostics/oblique-right-c8-intact-ganglion-tissue.json",
+          "intactTissueIri": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3#cervicothoracic-osseous-and-soft-tissue",
+          "intactTissueSourceSha256": "a1e767abea14fd380f3407f819c49cd530d3270a2a62923333cd626b321fb4be",
+          "intactRegistrationEvidence": {
+            "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/signed-anatomical-route-matrix.json",
+            "sha256": "8a2601bf54f2d4d1921cf9e551832c6d6c10906eecea9d2f75e4e70a63a8bdb1",
+            "bytes": 55636
+          },
+          "qualifiedIntactTissueTriangles": 838,
+          "trueRemovedOccupantCentroidCount": 857,
+          "radialDepth": [
+            0.0,
+            0.9613374714180536
+          ],
+          "sameCoordinateInterfaceProof": {
+            "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+            "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+            "bytes": 46798
+          }
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "midsagittal-c6-t5-transition-column": {
+      "member": "outputs/diagnostics/midsagittal-c6-t5-transition-column.json",
+      "planeAbcd": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rawNativeLumenTriangles": 6,
+      "reason": "Exact primary-frame cardinal teaching plane with neutral picks. An oblique T1 transverse slice or tissue-occupied dissection companion supplies the qualified picks."
+    },
+    "coronal-c6-t5-pedicles-and-thoracic-inlet": {
+      "member": "outputs/diagnostics/coronal-c6-t5-pedicles-and-thoracic-inlet.json",
+      "planeAbcd": [
+        0.0,
+        0.0,
+        1.0,
+        0.003
+      ],
+      "rawNativeLumenTriangles": 0,
+      "reason": "Exact primary-frame cardinal teaching plane with neutral picks. An oblique T1 transverse slice or tissue-occupied dissection companion supplies the qualified picks."
+    },
+    "axial-c7-t1-disc-and-foramina": {
+      "member": "outputs/diagnostics/axial-c7-t1-disc-and-foramina.json",
+      "planeAbcd": [
+        0.0,
+        1.0,
+        0.0,
+        -0.013
+      ],
+      "rawNativeLumenTriangles": 0,
+      "reason": "Exact primary-frame cardinal teaching plane with neutral picks. An oblique T1 transverse slice or tissue-occupied dissection companion supplies the qualified picks."
+    }
+  },
+  "meshTriangleCount": 52132,
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/author-input/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.10d",
+      "sha256": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2",
+      "bytes": 791168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/authorship.n3",
+      "sha256": "586b3df6ae87e759740879703df0abd02c65e7e70d7f8f94ef6722dbf9dc240a",
+      "bytes": 1581
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/constituency.json",
+      "sha256": "e0fe3d62e0676aa65cdde5ac804b122b40e2aa75ef4841e95281c47847784246",
+      "bytes": 3009
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/element-compile.log",
+      "sha256": "1b9981b2d49ba577d05c33b7609c26b30b68016fdee90ddcf614c81695d042b0",
+      "bytes": 835
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/element-query.log",
+      "sha256": "f0f6ff092f32d3b5ed198300615cd7d584c2b9e15e616e56d7d42ddd0dbbc729",
+      "bytes": 213898
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/element.n3",
+      "sha256": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b",
+      "bytes": 94781
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/element.q42",
+      "sha256": "890e0c27938af38997da42c23ea1f501a5917cd7cb6ae690d260f157a68d5dcd",
+      "bytes": 17183
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/element.shacl.ttl",
+      "sha256": "1388226a37e16c155ed7a40e3e03fb59c17e8405fe410e66e9c9a6439e5006b5",
+      "bytes": 765
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/element.shex",
+      "sha256": "cf6ed915deb541405cb20956691fa95121e9d4a8f96e8d14dd829a9be2039e84",
+      "bytes": 191
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/author.py",
+      "sha256": "e6e466fe4db813a468d1f758a4cd254c0252b46c5d6a346b4b35065e187e62ee",
+      "bytes": 8731
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/geometry-canal.vibe",
+      "sha256": "2b8b49437de5536dba88a9de9af2b5e563e472e22c0c23c9b12a1f8175ac91c1",
+      "bytes": 55895
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/geometry-exit-neutral.vibe",
+      "sha256": "cd6495ba832a06e7b1ca81b65ed8b2db1cd782da0d0a2f76a41161458c89bace",
+      "bytes": 248904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/geometry-intact.vibe",
+      "sha256": "ffc42c1837e30456b824f3cd4812ca041ad69210e31a6eb899b4acecd2d19bb6",
+      "bytes": 66338
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/geometry-left-c8-dissection.vibe",
+      "sha256": "b65db1d60d1903338169be9de59e4dede31fb93352ca8190926dba8d6e3f2fd5",
+      "bytes": 16199
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/geometry-left-c8-intact.vibe",
+      "sha256": "341dc482844e72a0f6797f70a163f9753ecacb4f066ed97a00a7ca472d6bfbb1",
+      "bytes": 23071
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/geometry-nucleus.vibe",
+      "sha256": "5477a3fbe7855a1699d8e906ecd3d5798a30ea85a201ac1f09597a32949411c6",
+      "bytes": 44625
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/geometry-right-c8-dissection.vibe",
+      "sha256": "c7d0761c3a4ecee12a2785999000048baf9c4424ed3435099ab44e3b97d1bc12",
+      "bytes": 16564
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/geometry-right-c8-intact.vibe",
+      "sha256": "e2d366dbbbdd218e0973ad0ef9288dcef4b08a4ac9807ca8bcd3a7a6e4af950c",
+      "bytes": 23588
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/geometry-whole.vibe",
+      "sha256": "eeb82cc0d13cbe13ad90914ffaf918337e3669b42b868e359427758530ad65d8",
+      "bytes": 1066124
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/motion.py",
+      "sha256": "615265e4c6d44c3c098a615ad08b347366c26f8ab58d5172d8de876b650d8838",
+      "bytes": 2566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/package.py",
+      "sha256": "d953a059f3a314911305946ac1db6fc9a6fdcf24ccfa37d0e7f0994242f659e7",
+      "bytes": 25170
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/profiles.py",
+      "sha256": "a081b921170a5a36973cc3eea8b9cf9f060e8424036d3264bd718e90b69cd535",
+      "bytes": 7305
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/routes.py",
+      "sha256": "99c1a0f6afdb2069644e816f66565e8a5202d2ed509ab437c766a51f997d4aa2",
+      "bytes": 6402
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authoring/sections.py",
+      "sha256": "fe3bc64aec169d29c399a84f6afd0169ef2978588d5f80310f05a4dc29adf43e",
+      "bytes": 8448
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/authorship.n3",
+      "sha256": "586b3df6ae87e759740879703df0abd02c65e7e70d7f8f94ef6722dbf9dc240a",
+      "bytes": 1581
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/c6-c7-disc-annulus.10d",
+      "sha256": "69a04b7cef44950ec35dc9d7ddf069fac59b2075ea224556c1f0907c03e2b2ff",
+      "bytes": 23232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/c6-c7-nucleus-pulposus.10d",
+      "sha256": "728dd33e079cd29eb4da6fdde7fcf7f628bf504d584bd6f3d03a330fba4eb9ba",
+      "bytes": 13184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/c6.10d",
+      "sha256": "b64705d17357872163b454ee3b97586b971f8f2b0bfeb11393fd176bd9cc319f",
+      "bytes": 28672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/c7-t1-disc-annulus.10d",
+      "sha256": "fc1ae77b74f0530e49898a5d19de90dd20a488821e295118ca79bd54592530ad",
+      "bytes": 23232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/c7-t1-nucleus-pulposus.10d",
+      "sha256": "044ee950a2b13e5053a3f84d2712c0a1f3d3d25fbae24a6a4d44ceaa7a5adf5f",
+      "bytes": 13184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/c7.10d",
+      "sha256": "9f0501b13edaf144d5dda11c514acc615ed60caa1cce8743c5a4a7de90381bd9",
+      "bytes": 30016
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-c6-c7-zygapophyseal-capsule.10d",
+      "sha256": "735807a6c1bd91701d274f9cc9ddd72e757efac57d3af691d3a463c3896e7b05",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-c7-t1-zygapophyseal-capsule.10d",
+      "sha256": "fa443335f6cf73bd1a90e8fdb319215870280e8fc76340aa2f938944769dbae0",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-c8-foraminal-epineurial-sleeve.10d",
+      "sha256": "294f34cf2e651f0fdadd488162afe46db9708f6047d6308f22b74e62f46e3841",
+      "bytes": 9152
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-c8-spinal-nerve-and-ganglion.10d",
+      "sha256": "6c302cd45aaaa2c82612974a92d3f4a4072af052dedf88ccbfc69987e39944da",
+      "bytes": 9280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-first-rib.10d",
+      "sha256": "c6d959ebd6485c75cd834760b5ffa866e8b169e2f37561c8b6b09c940b54c038",
+      "bytes": 16320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-sibson-suprapleural-dome.10d",
+      "sha256": "84706eb8be5d3161a12a4a88a2243dba213e2d80da218de338f40f7a0f2c8852",
+      "bytes": 14592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-t1-spinal-nerve-and-ganglion.10d",
+      "sha256": "6c67c31e7270ac039e00978090fc019a93dc6fcbe3b7e93c554431ad37c59f07",
+      "bytes": 9280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-t1-t2-zygapophyseal-capsule.10d",
+      "sha256": "239a9a4ed4be25701c8da6eeb1fa1a1e6f8a986c40dd05fe08df7241e910fc03",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-t2-t3-zygapophyseal-capsule.10d",
+      "sha256": "842d176b1052cf549f803d65ffe5f3bf8631981f53b93b5869542f07988d639c",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-t3-t4-zygapophyseal-capsule.10d",
+      "sha256": "cfaa52400ffd2a5d89e4a61545c01f115a19160e7552adb79e5abe4e581b365f",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/left-t4-t5-zygapophyseal-capsule.10d",
+      "sha256": "653f95c968cf363745f4415e6252d072d8139a734853250b1cc56fb0fcdcaf0c",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/nuchal-to-supraspinous-ligament.10d",
+      "sha256": "56c8bce46902108c98bb1f26ad59e997fed4cb37690ded43d5692a97f5f9d550",
+      "bytes": 9664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-c6-c7-zygapophyseal-capsule.10d",
+      "sha256": "76213b68265eac6021061d96caa1f7fb1be22a54c03eea7ca6e4453365583be7",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-c7-t1-zygapophyseal-capsule.10d",
+      "sha256": "b589ae7ad7f4dddec217e18cec1944257779c4e86a6861571dd9142db5e60659",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-c8-foraminal-epineurial-sleeve.10d",
+      "sha256": "6a0c2a6fc68da85270e2a06add6b0c866709613b52ce13d0b873d005f26f12be",
+      "bytes": 9216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-c8-spinal-nerve-and-ganglion.10d",
+      "sha256": "7a64146c31f9a36d88111c460a8860c5dcd8297303563b1658b2fddd8b71d811",
+      "bytes": 9280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-first-rib.10d",
+      "sha256": "b2286849eaa728544746dfbab48549ca147f2c8c45d10ef3c813c5eb4d79e489",
+      "bytes": 16320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-sibson-suprapleural-dome.10d",
+      "sha256": "9dee34b45bcb855b7959220ec765b363b6167b1b3592c56ddaf3ae2b1e56664e",
+      "bytes": 14336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-t1-spinal-nerve-and-ganglion.10d",
+      "sha256": "63dcb8797accff6b917d9c029fe1ad92d93181d16a216b164fbf0bc30ffde4cb",
+      "bytes": 9280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-t1-t2-zygapophyseal-capsule.10d",
+      "sha256": "5505320eccffae801afb5282be3a4d6a2dea43fbd0cc19dae0dd7bb7fd3377d3",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-t2-t3-zygapophyseal-capsule.10d",
+      "sha256": "08a6d01ddb787a55ae82e6ae64500a981b0b60b9b0624b1439d49d1ed28bca4d",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-t3-t4-zygapophyseal-capsule.10d",
+      "sha256": "261a5d5ce88474db2a1b086ff928f3c5f01b918b8563b01421775b1795fc9972",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/right-t4-t5-zygapophyseal-capsule.10d",
+      "sha256": "bb8df4f6b65f0865637e9d02588cfee1449fe37398eaa720ecc2d93918feb3d7",
+      "bytes": 6656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t1-t2-disc-annulus.10d",
+      "sha256": "560c3382394d1c4a9bea3b953d45214e83a6385cd618f63d58d95bf7b9c5fe88",
+      "bytes": 23232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t1-t2-nucleus-pulposus.10d",
+      "sha256": "bd3454dbdd2a75f3ab1e6e0305c12b460483e94e89475a65446b872fdb8f6c00",
+      "bytes": 13184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t1.10d",
+      "sha256": "6f96d55410e0ddadc7264964bc8c13c7acbe8d703d98815cccae62213ba08ada",
+      "bytes": 31360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t2-t3-disc-annulus.10d",
+      "sha256": "908b51f2ffca66694b3325b7b1e1fd5c3566e7a216b03895d8ef8b3ecd23044e",
+      "bytes": 23232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t2-t3-nucleus-pulposus.10d",
+      "sha256": "911b2101b04d39c324716ecb57217033a901e8075c80cc7f2517b35a251e1211",
+      "bytes": 13184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t2.10d",
+      "sha256": "34e21949ef89762f1730e9fb0fa33caeca201582ba7e98966da06008b86c34d4",
+      "bytes": 30528
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t3-t4-disc-annulus.10d",
+      "sha256": "7efb1e486ca952572f8a8bb48732f9c014f9da7f9004f8b24abcf326e849f190",
+      "bytes": 25088
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t3-t4-nucleus-pulposus.10d",
+      "sha256": "66bee65375ae45081a9d3c6846149c38f5626118227f6a9013c6850f5a40a0bf",
+      "bytes": 13184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t3.10d",
+      "sha256": "3b2e8f33c764b9d75b80571be4b862ceb463b49feef4c84b5e066ede249d120c",
+      "bytes": 30784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t4-t5-disc-annulus.10d",
+      "sha256": "cac25329f49352d7393725fb26e402a68b87303fccfbda7d873abbd1a211ff24",
+      "bytes": 25408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t4-t5-nucleus-pulposus.10d",
+      "sha256": "de945cd33d3e0adef5e151d90b40b405ba63ec5274d64dbdd85ae8afce695ae6",
+      "bytes": 13184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t4.10d",
+      "sha256": "5a66f2cb371c3fcfddb1cf03a7c9dae4f3da4cd7735e7e77382e78598824a279",
+      "bytes": 31360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/constituents/t5.10d",
+      "sha256": "6019823a976b7e4d4b0f93301a72a247d0b917c2d7f7a73fb9642a9a7c4c71a9",
+      "bytes": 31872
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/diagnostics/axial-c7-t1-disc-and-foramina.json",
+      "sha256": "6a2a1e27020cf9c0c53c6932dd26e105ab5719c6acaa1b2f9bf1655e0ff67d3b",
+      "bytes": 1077
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/diagnostics/axial-c7-t1-intact-nucleus-tissue.json",
+      "sha256": "c7bf925967943c32260c6367029dc05462419fc341447aca7ca6d6d066403ac6",
+      "bytes": 1422
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/diagnostics/coronal-c6-t5-pedicles-and-thoracic-inlet.json",
+      "sha256": "34071018744a1c26f60df0316ac1772e7d94e11e82a4fdabc14e6e1751ce200f",
+      "bytes": 1075
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/diagnostics/midsagittal-c6-t5-transition-column.json",
+      "sha256": "6be162f8600a0b54a8d5a1ce89fc8d4a699a021e880faa4c2595144820ca3cf7",
+      "bytes": 1418
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/diagnostics/oblique-left-c8-intact-ganglion-tissue.json",
+      "sha256": "be385c92ef20f142694983c46498dd9c2cae74885472a81cd19d10ca59065b9e",
+      "bytes": 1481
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/diagnostics/oblique-left-c8-open-foraminal-control.json",
+      "sha256": "bc53b8b51ef44e05986bc87b33396c5f5fcc6c0444d755f7090788ef11588190",
+      "bytes": 1141
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/diagnostics/oblique-right-c8-intact-ganglion-tissue.json",
+      "sha256": "578b27475cbf23182da1315d9e454113836e2eb90c8d749827c0ba7f96a67d6e",
+      "bytes": 1482
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/diagnostics/oblique-right-c8-open-foraminal-control.json",
+      "sha256": "418df9ba7549a51c056dc3f08f9e7d4bca3801e0a66b48f006e025976fb388f8",
+      "bytes": 1487
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/element.n3",
+      "sha256": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b",
+      "bytes": 94781
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/element.q42",
+      "sha256": "890e0c27938af38997da42c23ea1f501a5917cd7cb6ae690d260f157a68d5dcd",
+      "bytes": 17183
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/element.shacl.ttl",
+      "sha256": "1388226a37e16c155ed7a40e3e03fb59c17e8405fe410e66e9c9a6439e5006b5",
+      "bytes": 765
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/element.shex",
+      "sha256": "cf6ed915deb541405cb20956691fa95121e9d4a8f96e8d14dd829a9be2039e84",
+      "bytes": 191
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.10d",
+      "sha256": "f3a700c2630b70921b990c75c9264257d6fca5e455a39176e0879fc34bb4b9f2",
+      "bytes": 791168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.n3",
+      "sha256": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b",
+      "bytes": 94781
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.q42",
+      "sha256": "0ec9d1091e1b0d217b6ccb05fd47d2128ea96db2043a0f0852b594e21c967193",
+      "bytes": 17183
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.sdfb",
+      "sha256": "670d83076636b59d4a40fa7207302fc6a3ae7811f6570ece2a5ffd424b20ad08",
+      "bytes": 250048
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/manifest.q42.yaml",
+      "sha256": "19c9635afd7316b7ab69d529402bcb573696a016ec3320e6bf389a9b74b67371",
+      "bytes": 669
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/motion/c6-extension.10d",
+      "sha256": "7a0f5fdc1333051b18d58e05aa34a3697a093692f04322cc81cf85cb071bb129",
+      "bytes": 28672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/motion/c6-flexion.10d",
+      "sha256": "ba1052395d91585d473c99ac1a4d8129b57dcce4d5f4253a0b289bcfaff5280f",
+      "bytes": 28672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/motion/c6-rest.10d",
+      "sha256": "b3142bda7b5cae1cd3bf81641a254025684207bed0b34b88eaa04a3a42e2cb0f",
+      "bytes": 28672
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/motion/c7-extension.10d",
+      "sha256": "ab571fc1e3312365245660ad34c2bf1ca0b3312900cfb8de68ea94b29bd77ca5",
+      "bytes": 30272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/motion/c7-flexion.10d",
+      "sha256": "e9dd23a469356522211b65fd0f871648a53e5363dc08b6874ee1a22283e3694d",
+      "bytes": 30272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/motion/c7-rest.10d",
+      "sha256": "546275709d340387635fdf8b30f38effe15985dc1073e07f984a19c0bfbfeb5a",
+      "bytes": 30016
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/motion/t1-extension.10d",
+      "sha256": "3c3d1299d0d15832e4a2ccf78c4e4046636992d1ec4cfb0b8e8078dc50e65527",
+      "bytes": 31360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/motion/t1-flexion.10d",
+      "sha256": "bd3e0ec34fef28f91ecab4914409ac70624c187ee9cb17f7243f5f0df975098c",
+      "bytes": 31360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/motion/t1-rest.10d",
+      "sha256": "f1c732a10ef506c5b9f17af9a8dc862b443f8718c0b1f6e060ab1e31475f3e71",
+      "bytes": 31360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/partonomy-rules.n3",
+      "sha256": "419f1ae8707534335ba66ed23d4bf3674c0c6c6983bb3f2ea66e280bbe5be40c",
+      "bytes": 248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/canal.10d",
+      "sha256": "5eaac3fa060eb811422ca9058f4d2150d8d0495854dae792513ac405866bac3b",
+      "bytes": 223872
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/canal.sdfb",
+      "sha256": "6415019fafeda63fa8389e2cb35cbda8567b1af85f16adae95dac4cbe175c629",
+      "bytes": 191296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/exit-neutral.10d",
+      "sha256": "863561152857ea54023323a57baa54f50fd2d2cb304043bfdb77fbdb5fd974db",
+      "bytes": 313856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/exit-neutral.sdfb",
+      "sha256": "5daa5ed4fee8b5e469c11c178d45764e74a541fed1bb05d029a021d6993f120a",
+      "bytes": 195904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/intact.10d",
+      "sha256": "4f6f00d9e7f7d086a98930fc778e8ad3ce0def6ffd8930828a7142c5e18a0097",
+      "bytes": 274176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/intact.sdfb",
+      "sha256": "d498b142780645673ec61651618ab243bff3a0c90b9bf648cf2e7b2eba1a1679",
+      "bytes": 239680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/left-c8-dissection.10d",
+      "sha256": "99ace12916051975ef31f99d0a42f2c38e8696d19fcf0951c8f735b313667dbc",
+      "bytes": 126784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/left-c8-dissection.sdfb",
+      "sha256": "a90df4dd44be025673d7fe521bae41f871b9045af308212cf736678816e788f6",
+      "bytes": 116416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/left-c8-intact.10d",
+      "sha256": "07fe7ffe43f47172763b558a1c45dcc135463b7076be16bbb24db20166d52b95",
+      "bytes": 129856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/left-c8-intact.sdfb",
+      "sha256": "68844a77bc91cd55f570b7af0d8a649abb9b23873bc8f31dce0898f86411ecee",
+      "bytes": 116416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/nucleus.10d",
+      "sha256": "ca0956f6f16a0a3ade4826035cb03521b83d5748622778e56976dbcd078aa586",
+      "bytes": 264128
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/nucleus.sdfb",
+      "sha256": "3575ca40fc54d4954464d73b04e526568b0bba6ebc58c52c0ed85ff3bc1e5f73",
+      "bytes": 239680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/right-c8-dissection.10d",
+      "sha256": "edd85fe90033cc2474e2e15437cb6c63acc93d9fbf17be4d199f5fd88c9b1ca7",
+      "bytes": 126848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/right-c8-dissection.sdfb",
+      "sha256": "e3d0c052efd55ca0af900a5bcbbe499df79b0cbb3dfb20880881ee916e67c87d",
+      "bytes": 116416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/right-c8-intact.10d",
+      "sha256": "a1e767abea14fd380f3407f819c49cd530d3270a2a62923333cd626b321fb4be",
+      "bytes": 129920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/right-c8-intact.sdfb",
+      "sha256": "1d49a0d6506bebde286167e18555510642a22bff0a64d24e163989a0184b9a9f",
+      "bytes": 116416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/registered/whole.10d",
+      "sha256": "719262d392332483e09c7326add6c0c9896bca96fc66319471602fdc92c876fe",
+      "bytes": 735104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/sections/axial-c7-t1-nucleus-removal-interface.json",
+      "sha256": "9191bd04a254605fc7c53a0fd9c6fa2e2b877ba1e4c7f321b98bc35888a14905",
+      "bytes": 1447
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/sections/oblique-left-c8-foraminal-dissection-interface.json",
+      "sha256": "75461568203be87a65bcf7b1b528b6bd39b8e6eba3a3a74a4fc7d8c18c7c9790",
+      "bytes": 1510
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/sections/oblique-right-c8-foraminal-dissection-interface.json",
+      "sha256": "e21d5f57e0715d51bb089cfb4ffec0fc14caee1642f9203c8e036549e0d238fb",
+      "bytes": 1511
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/sections/oblique-t1-vertebral-canal-registered-companion.json",
+      "sha256": "283eeea1bb3130edddf611acf61d202c06ddd6eadcb0113bf34a7f4eba45db4e",
+      "bytes": 1507
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/species.md",
+      "sha256": "e27a3caf4ad7615d8370c2017efe875fecc9836b477fd883f1ffac094755668d",
+      "bytes": 1784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/assembled-crossings.json",
+      "sha256": "07ca747c60b8d2a49a8127a610dbf41df1f5286499ddfaba79143d0000714958",
+      "bytes": 275
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/assembled-topology.json",
+      "sha256": "89ab90bda14b7b185aab11c2f0ebcd159e32ad2a47fad16ee8a24e605e4ba58a",
+      "bytes": 5884
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/constituency.json",
+      "sha256": "e0fe3d62e0676aa65cdde5ac804b122b40e2aa75ef4841e95281c47847784246",
+      "bytes": 3009
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/native-rig-motion.json",
+      "sha256": "1198253dce7a3b21ee637585501d2ca873d3adf79f57f2bc14f4db9a304b6407",
+      "bytes": 6413
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/ontology-readback.json",
+      "sha256": "b8254da9f812c94014ce0acc3c73fb20ac46dc2dc8b0955c848c5744e6e6a1aa",
+      "bytes": 15048
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/section-evidence.json",
+      "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+      "bytes": 46798
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/semantic-parity.json",
+      "sha256": "3b6972dec9be13c30ca35cd8aab288c7bca1e7b41a6dca78d883300ec080df2d",
+      "bytes": 2753
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/export/verification/signed-anatomical-route-matrix.json",
+      "sha256": "8a2601bf54f2d4d1921cf9e551832c6d6c10906eecea9d2f75e4e70a63a8bdb1",
+      "bytes": 55636
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2-compile.log",
+      "sha256": "16eb9f5a5ce73d51a07c86a5830dff354785639dbcff5d28860b8591c6606d03",
+      "bytes": 1319
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2-query.log",
+      "sha256": "b9cb9a32bf6dd409e59c2ebd226d63065a07193e5ce8c81900a43114826442ef",
+      "bytes": 214019
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.hmc",
+      "sha256": "f78faa79bb27246b55300178958ee183382cc3ca29270d1e42e38685ae6a00f3",
+      "bytes": 15994543
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.n3",
+      "sha256": "1ebb31dc957310cc5584d8bc13025a86865a6c5b15ac9831b38d84c1801b332b",
+      "bytes": 94781
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.q42",
+      "sha256": "0ec9d1091e1b0d217b6ccb05fd47d2128ea96db2043a0f0852b594e21c967193",
+      "bytes": 17183
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/manifest.q42.yaml",
+      "sha256": "19c9635afd7316b7ab69d529402bcb573696a016ec3320e6bf389a9b74b67371",
+      "bytes": 669
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/model-parameter-ledger.json",
+      "sha256": "5e4ac3fa22dcac0d3c80528c75d738ee75c718909aa21e5cdb9f704bd6532e60",
+      "bytes": 1611
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/model-validation.json",
+      "sha256": "5e23208fa90f9e41f560155e35f1a43c52973d52515e95183f7ebe9d753e5a68",
+      "bytes": 3932
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/native-verification.json",
+      "sha256": "b4142674b37920ba0a12a5ac1b35482f70e9356c151b881656a73bcc12f91a14",
+      "bytes": 52307
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma10458.log",
+      "sha256": "b0d3220bfeaa46aed246eb105e1c90f500ecc56afba65eb8d4a3d76518fa3f04",
+      "bytes": 298
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma12234.log",
+      "sha256": "b4a2f2cffd901fc09ab037adebf89cb66822924dadb559c20626a225cfe77dc6",
+      "bytes": 226
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma12524.log",
+      "sha256": "41adfb59cb50154728ad8ad9d60ee6cc30c252c7af4b8068729731c5f0f2da4c",
+      "bytes": 252
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma12525.log",
+      "sha256": "7c5b5a10320ca773142a861dad5785a7f41966ea328d1adea1e08e88199eb885",
+      "bytes": 256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma13425.log",
+      "sha256": "90c787a73fcb0da5c106eeddf20bb1da383cc0576f2faf1dc65d536e805841ec",
+      "bytes": 248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma13427.log",
+      "sha256": "c11fab28cf463bb8edeaa418957d185b22105bf4522f6b0d428e9843c6675775",
+      "bytes": 240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma13495.log",
+      "sha256": "d4f793db05558ff1f967fdcd0167488ce80d72b76b7c975f6f28e416e962d2c6",
+      "bytes": 300
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma13500.log",
+      "sha256": "8a03f813578c250e860c26dfe2223b97820e4b2beb077b5a20e51899c49e3005",
+      "bytes": 298
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma13501.log",
+      "sha256": "6fdbeb8228d2af6b9ad4d16bf458f8aae6e2548211aaee755e2d96b3ad4ab210",
+      "bytes": 300
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma13899.log",
+      "sha256": "3850c8f1698e2c951bfa0aa78916a9bd0d366e66e978cf7156eeb75085b339c7",
+      "bytes": 298
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma13900.log",
+      "sha256": "fccd1cfa91e5f6bfc32e6917b3b6bf3d83f913e58a54884da5b119cbf8577a53",
+      "bytes": 302
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma24931.log",
+      "sha256": "5c2cd87db50c7363712825aa8f7fed65c055eee6ad605228515890a34edc3282",
+      "bytes": 342
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma306219.log",
+      "sha256": "9a9a2a7c049a15ea3ce95b5aec5f350b8d3d509d9c380166eec3c8d86e9e9e42",
+      "bytes": 262
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma34836.log",
+      "sha256": "2d243900d23b8a679bef8ea4d234991898690a9ec4f9eddc55cbebb541f45d6f",
+      "bytes": 240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma57866.log",
+      "sha256": "0fa15cdb7915ed268019ad62a0a6c2ee977bf5b0f232a59b9597fbf578c616c8",
+      "bytes": 248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma6038.log",
+      "sha256": "65716757a5330dfdfba80059857468a5a3adb89e68a83cbf4ee8b01fe4ed10f0",
+      "bytes": 258
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma6039.log",
+      "sha256": "d36eed70cc219072d25f6da55bc4bc06815e9fd18b2a10ca45ef152828c76773",
+      "bytes": 256
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma6462.log",
+      "sha256": "d982cffd4609419fcf446e134db36f54ddf60e09d11e5bc1be45b537ec815fd2",
+      "bytes": 260
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma6463.log",
+      "sha256": "75bd236f366057652f952bdfd93f2314c2b5c60d3fbf0010fcd380cf09257edd",
+      "bytes": 258
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma7857.log",
+      "sha256": "9763a7693b60d824de94dbb1aa32446d8c125247b21c29e408c1bd0bd3f2b585",
+      "bytes": 236
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma7987.log",
+      "sha256": "1076a44fe0c213266db6fed548988c98a26e4c3da30cdda114c4e273f8e3d9fb",
+      "bytes": 234
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma9165.log",
+      "sha256": "1b5455e286469d5bb00dc7a9e9f63fa5fc9f82215fb2762973fc8cf9ec6d1a42",
+      "bytes": 252
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma9187.log",
+      "sha256": "6692a19998951cabf3b0347337da4746c48a20eb5e2caf426c09f5e2546ab485",
+      "bytes": 254
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma9209.log",
+      "sha256": "141c1144adc2e1ae2b9142e202952917786e94220bb104beb1eeefc62a6905d9",
+      "bytes": 252
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma9248.log",
+      "sha256": "dc6d6da23d6faf642d1b334d5e093d73b5404b21f6408abe9524f1d1fb37a9f4",
+      "bytes": 254
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma9340.log",
+      "sha256": "73e9c9a24661ec468aef24a08888c9567a48603c119b3261a5f6a4f80ebd1619",
+      "bytes": 262
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma9680.log",
+      "sha256": "f4f14c0397a6a8c30277de0a2ad630ae37d2e1479f87764ebb73de65b0d68acd",
+      "bytes": 236
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-fma9922.log",
+      "sha256": "3996caa9002ce8e5085a22e45f0da38a6fcf418d446c641acdb6b1b966d58112",
+      "bytes": 252
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-readback.json",
+      "sha256": "b8254da9f812c94014ce0acc3c73fb20ac46dc2dc8b0955c848c5744e6e6a1aa",
+      "bytes": 15048
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-UBERON_0000044.log",
+      "sha256": "8bb0c0aff3d42fb1c3b1d5b4d5136ae517d24a229f447d6f6f262aff60578ca7",
+      "bytes": 246
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-UBERON_0000124.log",
+      "sha256": "7af22ecd5aa3e239ca4bd5a1f0cb5ec9056b050a0dac35797b2262d46d0818d5",
+      "bytes": 226
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-UBERON_0001484.log",
+      "sha256": "23783f267b56bb7858241a6299da84383ab718e33a14adf345d7ce81ca95d2c2",
+      "bytes": 240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-UBERON_0001780.log",
+      "sha256": "28b5bcea8c2863271c99159c3cd6f0c67d5f7fe2cc706f8a95debd2a508bfd20",
+      "bytes": 230
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-UBERON_0002242.log",
+      "sha256": "bf6d04bc9d2b88af25f4743231911e90c6dfbcdbc2e612987e9ee2e0f1100d1a",
+      "bytes": 238
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-UBERON_0002347.log",
+      "sha256": "795a4115175faed20b2450c21b2c4f1e44d4343ad995eb318ad22a49fee95690",
+      "bytes": 240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-UBERON_0002413.log",
+      "sha256": "5a383bce652af865d119a03efde2a3fc322287a145ab0d7978e5d86d8698f85c",
+      "bytes": 240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-UBERON_0004715.log",
+      "sha256": "c4c10d22aab2b95a296cf8713923ea12dc7ab9aacaca23d52556b332589da121",
+      "bytes": 284
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/ontology-UBERON_0006692.log",
+      "sha256": "2977c7e9b531896accda619a5a1a015114f47ab73c7cf8776d98bf44fcfb2526",
+      "bytes": 236
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/partonomy-rules.n3",
+      "sha256": "419f1ae8707534335ba66ed23d4bf3674c0c6c6983bb3f2ea66e280bbe5be40c",
+      "bytes": 248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/preview/front-view-assumed.png",
+      "sha256": "69bd1b5987719fa146f3978d5c388fac15bde09c110134171b76c1b8a2de5e81",
+      "bytes": 383733
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/preview/index.html",
+      "sha256": "8b55a2767df31ccabd1acb431e8985bbdb25a31cc9de0e608d64497c474af5b4",
+      "bytes": 1613233
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/preview/review-receipt.json",
+      "sha256": "094bed21211657e300aab21adc8eb9fc0eb2acca1ffaf202841d2701bb0e8ca9",
+      "bytes": 4082
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/preview/side-view-assumed.png",
+      "sha256": "19e19d6935759d10dc5c74d05f6ba683fa9314d3c9a33a24901352023bda9fe9",
+      "bytes": 376874
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "af4b29f94f5f9d58e1162cfcc702dfe06c7e6e646108d5d7e4f007ae32b95798",
+      "bytes": 431872
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/preview-source.json",
+      "sha256": "8cca9bbe52a1fd430e622954e56f3734d88739c12667b3ccafee8083f5ae47d8",
+      "bytes": 1871
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/preview.log",
+      "sha256": "8d102c63e549394a37b39a2e5266aa0a20a5bf7376117f1df3dde442fe852b4f",
+      "bytes": 126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/produce.log",
+      "sha256": "020582fc720d1531367e7add481b6f04d24fc4727e260aba88314aeb241cbf57",
+      "bytes": 451
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/reopen.log",
+      "sha256": "39f462807e8fe4705812ea4fe6d771ce98af48219ab3e4d97cd9eb2cfc2d28bd",
+      "bytes": 465
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/section-evidence.json",
+      "sha256": "e7781fd2da4c7f0f703067e069b249823a52bac69538edcda05dd4b8d29f9b85",
+      "bytes": 46798
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/semantic-parity.json",
+      "sha256": "3b6972dec9be13c30ca35cd8aab288c7bca1e7b41a6dca78d883300ec080df2d",
+      "bytes": 2753
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/source.vibe",
+      "sha256": "fd59e96033f995fe351de0e0e9deb86791c89996bfe317df2d37a18b04415a74",
+      "bytes": 8225
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/species.md",
+      "sha256": "e27a3caf4ad7615d8370c2017efe875fecc9836b477fd883f1ffac094755668d",
+      "bytes": 1784
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/strict/female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2.hmc",
+      "sha256": "f78faa79bb27246b55300178958ee183382cc3ca29270d1e42e38685ae6a00f3",
+      "bytes": 15994543
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/canonical/verify.log",
+      "sha256": "2afe159f8f69f560c7b7ccecbac874d6de7bae2fc723766d9f8a3547b747c882",
+      "bytes": 25514
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave82/ax-cervicothoracic-c6-t5-r3/selection.json",
+      "sha256": "f368359bf192feb92addf611d43f183e2eadf81411a7902e0fd082e65fe868c1",
+      "bytes": 7809
+    }
+  ]
+}

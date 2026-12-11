@@ -1,0 +1,9 @@
+{
+  "job": "AX-CERVICOTHORACIC",
+  "assetId": "urn:qualia:anatomy:medical-atlas:cervicothoracic:adult-reference:female-complete-c6-to-t5-cervicothoracic-vertebrae-discs-zygapophyseal-capsules-ligamentum-nuchae-and-first-rib-sibson-dome-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Native female-reference C6\u2013T5 chart with seven vertebral bodies and open arches, six annulus\u2013nucleus discs, twelve hollow facet capsules, nuchal-to-supraspinous ligament relief, paired first ribs and suprapleural membranes, and both C8 and T1 nerve exits in distinct interspaces.",
+  "openScope": "C6\u2013T5 vertebral canal remains continuous and externally open at specimen ends and interlevel exits. The exact cardinal whole-column views retain neutral pick semantics. The T1 oblique companion qualifies a transverse osseous canal pick. The C7\u2013T1 nucleus and bilateral C8 nerve targets qualify only the additional footprint exposed by same-frame tissue removal. Each C8 nerve travels through C7\u2013T1 and each T1 nerve travels through T1\u2013T2. The C8 field clips a preserved native epineurial wall interval with open trims and represents the occupied neural interface at the true lateral exit. The dry bony and periarticular exit is open to surrounding space. Bilateral C8 egress is verified on mesh-clear signed links. The primary 56 grid is for whole geometry and guarded canal continuity, with limited sampling of fine tissue margins. Suprapleural membranes form regional inlet surfaces near C7 processes and the first-rib inner margins. Articular and fascial appositions use teaching clearances; contact mechanics, living nerve loading, exact capsular histology and individual morphology remain open. Clinical, privacy and external validation holds remain.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave82\\ax-cervicothoracic-c6-t5-r3"
+}
